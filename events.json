@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T13:27:53-08:00",
-  "event_count": 118,
+  "generated_at": "2026-12-05T13:15:32-08:00",
+  "event_count": 104,
   "events": [
     {
       "title": "American Land",
@@ -30,7 +30,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition features works from the Spanish viceregal or colonial period in Central and South America.",
+      "description": "Elvin A. Duerst’s gift of works from the Spanish viceregal period in Central and South America.",
       "url": "https://portlandartmuseum.org/event/highest-heaven/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/William-Sartain-The-Aqueduct-904x565.jpg",
       "neighborhood": "Downtown",
@@ -49,7 +49,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
+      "description": "Conversations in Clay presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
       "url": "https://portlandartmuseum.org/event/conversations-in-clay/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/Archangel-Gabriel-904x565.jpg",
       "neighborhood": "Downtown",
@@ -68,7 +68,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Portraiture is about truth and honesty, reflecting how we choose to be portrayed.",
+      "description": "Portraiture is about truth and honesty in how we choose to have ourselves portrayed.",
       "url": "https://portlandartmuseum.org/event/facing-ourselves/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/George-Luks-Mike-the-Bite-904x565.jpg",
       "neighborhood": "Downtown",
@@ -87,7 +87,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition features avant-garde paintings from the first exhibition organized by French artists in 1874.",
+      "description": "In 1874, a group of French artists organized the first exhibition of sketch-like avant-garde paintings.",
       "url": "https://portlandartmuseum.org/event/global-impressionism/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2024/08/Monet-Waterlillies-unframed-904x565.jpg",
       "neighborhood": "Downtown",
@@ -106,7 +106,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition celebrates a spectacular selection of European art given to the Portland Art Museum.",
+      "description": "In 1952, the Portland Art Museum was given a spectacular selection of European art by the Kress Foundation.",
       "url": "https://portlandartmuseum.org/event/for-the-enjoyment-of-all/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/10/0061_0038_0000-Press-Kit-JPG-2400-Max-PPI-904x565.jpg",
       "neighborhood": "Downtown",
@@ -201,7 +201,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition spotlights powerful works of art in the Museum’s collections from China.",
+      "description": "Heaven and Earth spotlights powerful works of art in the Museum’s collections from China.",
       "url": "https://portlandartmuseum.org/event/heaven-and-earth-chinese-art-from-the-collections/",
       "image_url": "",
       "neighborhood": "Downtown",
@@ -302,7 +302,7 @@
       ],
       "description": "A lavish and satirical take on the silver-screen spectacle of Hollywood dreams.",
       "url": "https://portlandartmuseum.org/event/marco-brambilla/",
-      "image_url": "",
+      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/03/20251222_Brambilla_CFU_01-Press-Kit-JPG-2400-Max-PPI-904x565.jpg",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -378,7 +378,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores ancient Greek art known from objects excavated from rubbish heaps and graves.",
+      "description": "The ancient Greeks loved wall murals and small portable paintings, but most of these have been lost over time.",
       "url": "https://portlandartmuseum.org/event/myth-and-memory/",
       "image_url": "",
       "neighborhood": "Downtown",
@@ -439,7 +439,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition highlights Native American art gifts and purchases since the year 2000.",
+      "description": "Shifting the Narrative highlights Native American art gifts and purchases since the year 2000.",
       "url": "https://portlandartmuseum.org/event/shifting-the-narrative/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/10/Glenn-LaFontaine-Duck-Pipe-904x565.jpg",
       "neighborhood": "Downtown",
@@ -517,7 +517,7 @@
       "artists": [
         "Todd McGrain"
       ],
-      "description": "Todd McGrain’s original bust of York was secretly installed on Mount Tabor in 2021.",
+      "description": "Todd McGrain’s original bust of York, the only African American member of the Lewis and Clark expedition.",
       "url": "https://portlandartmuseum.org/event/todd-mcgrain-debut-of-york/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/03/York-904x565.jpg",
       "neighborhood": "Downtown",
@@ -557,7 +557,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Nine Women Artists will feature the work of the artists shown in Katherine Ace’s portrait painting.",
+      "description": "Nine Women Artists will feature the work of artists shown in Katherine Ace’s portrait painting.",
       "url": "https://portlandartmuseum.org/event/nine-women-artists/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/ACE279_9Portraits-904x565.jpg",
       "neighborhood": "Downtown",
@@ -627,7 +627,7 @@
       "id": "e52304d58bad"
     },
     {
-      "title": "Anish Kapoor: Dissolving Margins, from the Collections of Jordan D. Schnitzer and His Family Foundation",
+      "title": "Anish Kapoor: Dissolving Margins",
       "venue": "Jordan Schnitzer Museum of Art at PSU",
       "event_type": "exhibition",
       "start_date": "2026-08-28",
@@ -645,7 +645,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "75531e75224a"
+      "id": "a426601b5c8c"
     },
     {
       "title": "Rose Salane: Afterlife in Public",
@@ -745,7 +745,7 @@
       "neighborhood": "Washington Park",
       "address": "611 SW Kingston Ave",
       "price": "ticketed",
-      "price_note": "",
+      "price_note": "$18 general admission",
       "source": "ai",
       "id": "ee60bdd6b280"
     },
@@ -758,7 +758,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "What is the purpose of a public monument? To whom does it belong?",
+      "description": "What is the purpose of a public monument? How does a monument remind us of what we care about?",
       "url": "https://portlandartmuseum.org/event/imagine-monuments-a-partnership-with-arts-in-education-of-the-gorge/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/09/Imagine-Monuments-904x565.jpg",
       "neighborhood": "Downtown",
@@ -785,7 +785,7 @@
       "neighborhood": "Washington Park",
       "address": "611 SW Kingston Ave",
       "price": "ticketed",
-      "price_note": "",
+      "price_note": "$18 general admission",
       "source": "ai",
       "id": "7c4b1328fa65"
     },
@@ -830,48 +830,6 @@
       "price_note": "",
       "source": "ai",
       "id": "2c2e24e6ce3a"
-    },
-    {
-      "title": "I hope I still feel this way tomorrow",
-      "venue": "Elizabeth Leach Gallery",
-      "event_type": "exhibition",
-      "start_date": "2026-11-05",
-      "end_date": "2026-12-05",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Charlene Liu"
-      ],
-      "description": "An exhibition of new work made by Eugene-based artist Charlene Liu.",
-      "url": "https://www.elizabethleach.com/exhibitions/271-i-hope-i-still-feel-this-way-tomorrow-charlene-liu/overview/",
-      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2343/usr/images/exhibitions/main_image_override/271/liu_i-hope-i-still-feel-this-way-tomorrow_12.jpg",
-      "neighborhood": "Pearl",
-      "address": "417 NW 9th Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "b6fb1d74f199"
-    },
-    {
-      "title": "UnEarthed",
-      "venue": "Elizabeth Leach Gallery",
-      "event_type": "exhibition",
-      "start_date": "2026-11-05",
-      "end_date": "2026-12-05",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Nicola López"
-      ],
-      "description": "A multimedia practice spanning drawing, printmaking, installation, and hand-drawn animated video by Santa Fe-based artist Nicola López.",
-      "url": "https://www.elizabethleach.com/exhibitions/272-unearthed-nicola-lopez/overview/",
-      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2343/usr/images/exhibitions/main_image_override/272/lopez_unearthed_8.jpg",
-      "neighborhood": "Pearl",
-      "address": "417 NW 9th Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "323db0d9bb63"
     },
     {
       "title": "Thought Forms: Open Studio",
@@ -950,28 +908,6 @@
       "price_note": "",
       "source": "ai",
       "id": "55ee38811455"
-    },
-    {
-      "title": "Confidants: Rick Bartow and Seiichi Hiroshima",
-      "venue": "Froelick Gallery",
-      "event_type": "exhibition",
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-30",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Rick Bartow",
-        "Seiichi Hiroshima"
-      ],
-      "description": "Two close friends whose collaboration spanned decades.",
-      "url": "https://froelickgallery.com/exhibitions/153-confidants-rick-bartow-and-seiichi-hiroshima-two-close-friends-whose-collaboration-spanned-decades./overview/",
-      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/froelickgallery/images/view/0aef5c989e3b46e969206f42fe6c31fbj/froelickgallery-rick-bartow-bbj-amarylis-1999.jpg",
-      "neighborhood": "Pearl",
-      "address": "714 NW Davis St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "2a14566ce56f"
     },
     {
       "title": "Homing",
@@ -1094,23 +1030,23 @@
       "id": "5d80c5fea3bb"
     },
     {
-      "title": "Holiday Weekends at the Garden",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
+      "title": "Opening Up",
+      "venue": "Carnation Contemporary",
+      "event_type": "exhibition",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-20",
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Enjoy the winter landscape and traditional decorations at the garden.",
-      "url": "https://japanesegarden.org/pjg-events/holiday-weekends-at-the-garden/2026-12-04/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
+      "description": "A group exhibition.",
+      "url": "https://carnationcontemporary.com/Opening-Up",
+      "image_url": "https://freight.cargo.site/t/original/i/363e50ac699e704036214576d32e7f0a42c4ab87bcb40eaca65c9477c9a00f93/1---Sadie-Wechsler.jpg",
+      "neighborhood": "North",
+      "address": "8371 N Interstate Ave",
+      "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "6e76232940c0"
+      "id": "c0601b8dce61"
     },
     {
       "title": "Opening Up",
@@ -1121,7 +1057,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A group exhibition featuring various artists.",
+      "description": "Opening reception for the group exhibition.",
       "url": "https://carnationcontemporary.com/Opening-Up",
       "image_url": "https://freight.cargo.site/t/original/i/363e50ac699e704036214576d32e7f0a42c4ab87bcb40eaca65c9477c9a00f93/1---Sadie-Wechsler.jpg",
       "neighborhood": "North",
@@ -1130,25 +1066,6 @@
       "price_note": "",
       "source": "ai",
       "id": "010440e90df0"
-    },
-    {
-      "title": "Opening Up",
-      "venue": "Carnation Contemporary",
-      "event_type": "exhibition",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-20",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "A group exhibition featuring various artists.",
-      "url": "https://carnationcontemporary.com/Opening-Up",
-      "image_url": "https://freight.cargo.site/t/original/i/363e50ac699e704036214576d32e7f0a42c4ab87bcb40eaca65c9477c9a00f93/1---Sadie-Wechsler.jpg",
-      "neighborhood": "North",
-      "address": "8371 N Interstate Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "c0601b8dce61"
     },
     {
       "title": "Settings: A Workshop and Conversation with Rob Rhee",
@@ -1161,7 +1078,7 @@
       "artists": [
         "Rob Rhee"
       ],
-      "description": "Join artist Rob Rhee for a workshop on growing soil and its relation to his exhibition.",
+      "description": "Join artist Rob Rhee for a workshop on growing soil and its artistic significance.",
       "url": "https://www.converge45.org/events/settings-a-workshop-and-conversation-with-rob-rhee",
       "image_url": "https://images.squarespace-cdn.com/content/v1/649e666f9ba5a767aae57678/1795550199926-1IM1S9FMPRGF7W9NF0KQ/C45-SE-Cooper-Rhee-DZ2_6705-web.jpg",
       "neighborhood": "Northwest",
@@ -1182,7 +1099,7 @@
       "artists": [],
       "description": "A narrative medicine workshop exploring the Tarot system’s Archetype of the phool/Fool.",
       "url": "https://www.lclark.edu/live/events/415888-revealing-the-seed-that-blooms-a-narrative",
-      "image_url": "https://www.lclark.edu/live/image/gid/182/width/144/height/144/crop/1/src_region=666,232,1080,645/115433_1.rev.1795035429.jpg",
+      "image_url": "https://www.lclark.edu/live/image/gid/182/width/144/height/144/crop/1/src_region/666,232,1080,645/115433_1.rev.1795035429.jpg",
       "neighborhood": "Southwest",
       "address": "615 S Palatine Hill Rd",
       "price": "ticketed",
@@ -1258,19 +1175,19 @@
       "venue": "Portland Japanese Garden",
       "event_type": "workshop",
       "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
+      "end_date": null,
       "start_time": null,
       "end_time": null,
       "artists": [
         "Shoka Stonelake"
       ],
-      "description": "Learn to create illustrated postcards in this hands-on workshop.",
+      "description": "Join us for a creative workshop on illustrated postcards.",
       "url": "https://japanesegarden.org/pjg-events/etegami-japanese-picture-postcard-workshop-with-shoka-stonelake/2026-12-05/",
       "image_url": "",
       "neighborhood": "Washington Park",
       "address": "611 SW Kingston Ave",
       "price": "ticketed",
-      "price_note": "",
+      "price_note": "$25 per participant",
       "source": "ai",
       "id": "682dd2a71d98"
     },
@@ -1279,17 +1196,17 @@
       "venue": "Portland Japanese Garden",
       "event_type": "other",
       "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
+      "end_date": null,
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Enjoy the winter landscape and traditional decorations at the garden.",
+      "description": "Enjoy festive activities and decorations at the garden.",
       "url": "https://japanesegarden.org/pjg-events/holiday-weekends-at-the-garden/2026-12-05/",
       "image_url": "",
       "neighborhood": "Washington Park",
       "address": "611 SW Kingston Ave",
       "price": "ticketed",
-      "price_note": "",
+      "price_note": "$18 general admission",
       "source": "ai",
       "id": "f675de2c58ff"
     },
@@ -1298,11 +1215,11 @@
       "venue": "Portland Japanese Garden",
       "event_type": "other",
       "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
+      "end_date": null,
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "A special tour for members to explore the garden.",
+      "description": "Exclusive garden tour for members.",
       "url": "https://japanesegarden.org/pjg-events/member-garden-tour/2026-12-05/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1313,25 +1230,6 @@
       "id": "dbf7cd290c80"
     },
     {
-      "title": "Holiday Weekends at the Garden",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "Enjoy the winter landscape and traditional decorations at the garden.",
-      "url": "https://japanesegarden.org/pjg-events/holiday-weekends-at-the-garden/2026-12-06/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "4298792d3aaa"
-    },
-    {
       "title": "Love Beyond the Holocaust: An Evening with Eva Aigner and Family",
       "venue": "Oregon Jewish Museum and Center for Holocaust Education",
       "event_type": "other",
@@ -1340,7 +1238,7 @@
       "start_time": "18:30",
       "end_time": "20:00",
       "artists": [],
-      "description": "An evening with Eva Aigner and her family discussing their experiences.",
+      "description": "An evening with Eva Aigner and her family sharing their experiences.",
       "url": "https://www.ojmche.org/events/love-beyond-the-holocaust-an-evening-with-eva-aigner-and-family/",
       "image_url": "",
       "neighborhood": "Old Town",
@@ -1351,32 +1249,11 @@
       "id": "87fdbc6bec8c"
     },
     {
-      "title": "Estate Planning Seminar with Anastasia Yu Meisner",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Anastasia Yu Meisner"
-      ],
-      "description": "A seminar on estate planning for members and volunteers.",
-      "url": "https://japanesegarden.org/pjg-events/estate-planning-seminar-with-anastasia-yu-meisner/2026-12-09/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "f859ab691487"
-    },
-    {
       "title": "Opening Reception: Teagan White — Wallowing",
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
       "artists": [
@@ -1471,65 +1348,6 @@
       "id": "eecbcaf935e8"
     },
     {
-      "title": "Cultural Performance: Koto and Cello by SamaZama",
-      "venue": "Portland Japanese Garden",
-      "event_type": "performance",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "SamaZama"
-      ],
-      "description": "Enjoy a cultural performance featuring Koto and Cello.",
-      "url": "https://japanesegarden.org/pjg-events/cultural-performance-koto-and-cello-by-samazama/2026-12-12/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "c313dbff0a76"
-    },
-    {
-      "title": "Family Storytime in the Family Studio – Peace",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "A family-friendly storytime event focused on peace.",
-      "url": "https://japanesegarden.org/pjg-events/storytime-in-the-family-studio-peace/2026-12-12/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "aff6481c16db"
-    },
-    {
-      "title": "Holiday Weekends at the Garden",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "Enjoy the winter landscape and traditional decorations at the garden.",
-      "url": "https://japanesegarden.org/pjg-events/holiday-weekends-at-the-garden/2026-12-12/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "1b4c383aa902"
-    },
-    {
       "title": "Portrait Painting with Phoebe Steinhoff-Smith",
       "venue": "The Lantern",
       "event_type": "workshop",
@@ -1599,53 +1417,15 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "artists": [],
-      "description": "Opening reception for the new exhibitions.",
+      "description": "Opening reception for new exhibitions at OJMCHE.",
       "url": "https://www.ojmche.org/events/public-exhibition-opening/",
       "image_url": "",
       "neighborhood": "Old Town",
       "address": "724 NW Davis St",
       "price": "free",
-      "price_note": "RSVP encouraged but not required",
+      "price_note": "Free to attend; RSVP encouraged but not required",
       "source": "ai",
       "id": "ff06c7ab96af"
-    },
-    {
-      "title": "Mindfulness Tour",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "start_time": "09:00",
-      "end_time": "10:00",
-      "artists": [],
-      "description": "A guided tour focusing on mindfulness in the garden.",
-      "url": "https://japanesegarden.org/pjg-events/mindfulness-tour/2026-12-13/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "a236a8b6af17"
-    },
-    {
-      "title": "Holiday Open House",
-      "venue": "Froelick Gallery",
-      "event_type": "other",
-      "start_date": "2026-12-19",
-      "end_date": null,
-      "start_time": "14:00",
-      "end_time": "17:00",
-      "artists": [],
-      "description": "",
-      "url": "https://froelickgallery.com/exhibitions/",
-      "image_url": "",
-      "neighborhood": "Pearl",
-      "address": "714 NW Davis St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "a974f8051a38"
     },
     {
       "title": "Sip & Shop",
@@ -1679,34 +1459,13 @@
       ],
       "description": "Celebrate the joy and nostalgia of the holiday season with the timeless music of Vince Guaraldi's A Charlie Brown Christmas.",
       "url": "https://www.thelanternpdx.org/gatherings/charlie-brown-christmas",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1795554727103-WNWQS6L0E9IHQ1BRDJPO/SquareSpace+Inset+Event+Image+%2823%29.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794346140259-7M0PVK3MCQXILGAQ01R5/SquareSpace+Inset+Event+Image+%287%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "unknown",
       "price_note": "",
       "source": "ai",
       "id": "4ba4289b5901"
-    },
-    {
-      "title": "Cultural Performance: Oregon Koto-Kai",
-      "venue": "Portland Japanese Garden",
-      "event_type": "performance",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "start_time": "13:15",
-      "end_time": "14:30",
-      "artists": [
-        "Oregon Koto-Kai"
-      ],
-      "description": "Experience a cultural performance by Oregon Koto-Kai.",
-      "url": "https://japanesegarden.org/pjg-events/cultural-performance-oregon-koto-kai/2026-12-20/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "c13b99242216"
     },
     {
       "title": "Liminal: A Longest Night Gathering",
@@ -1719,32 +1478,13 @@
       "artists": [],
       "description": "An evening of music, poetry, and other wise ways of honoring grief, darkness, light, and the longest night of the year.",
       "url": "https://www.thelanternpdx.org/gatherings/liminal-longest-night",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794346140259-7M0PVK3MCQXILGAQ01R5/SquareSpace+Inset+Event+Image+%287%29.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1795554727103-WNWQS6L0E9IHQ1BRDJPO/SquareSpace+Inset+Event+Image+%2823%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "unknown",
       "price_note": "",
       "source": "ai",
       "id": "52659930988e"
-    },
-    {
-      "title": "Mindfulness Tour",
-      "venue": "Portland Japanese Garden",
-      "event_type": "other",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "start_time": "09:00",
-      "end_time": "10:00",
-      "artists": [],
-      "description": "A guided tour focusing on mindfulness in the garden.",
-      "url": "https://japanesegarden.org/pjg-events/mindfulness-tour/2026-12-27/",
-      "image_url": "",
-      "neighborhood": "Washington Park",
-      "address": "611 SW Kingston Ave",
-      "price": "ticketed",
-      "price_note": "",
-      "source": "ai",
-      "id": "28aa5414326c"
     },
     {
       "title": "Soundbath & Reiki with Lux Aura Energetic Wellness",
@@ -1754,10 +1494,12 @@
       "end_date": "2027-01-07",
       "start_time": "19:00",
       "end_time": "20:00",
-      "artists": [],
+      "artists": [
+        "Lux Aura Energetic Wellness"
+      ],
       "description": "This restorative experience encourages deep relaxation, energetic balance, and nervous system restoration.",
       "url": "https://www.thelanternpdx.org/gatherings/soundbath-reiki",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794592048732-WG0SGL3E6IR4TYND7LPN/SquareSpace+Inset+Event+Image+%2815%29.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794343655452-923T1HMNPWSHUQY9D055/SquareSpace+Inset+Event+Image+%283%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "unknown",
@@ -1770,7 +1512,7 @@
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-01-08",
-      "end_date": "2027-01-08",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
       "artists": [
@@ -1810,13 +1552,13 @@
     {
       "title": "Illuminate Aura Photography",
       "venue": "The Lantern",
-      "event_type": "workshop",
+      "event_type": "other",
       "start_date": "2027-01-14",
       "end_date": "2027-01-14",
       "start_time": "18:00",
       "end_time": "20:00",
       "artists": [],
-      "description": "Join us for an immersive aura photography experience capturing the human energy field.",
+      "description": "Join us for an immersive aura photography experience capturing the human energy field in vibrant colors.",
       "url": "https://www.thelanternpdx.org/gatherings/aura-photography",
       "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794343655452-923T1HMNPWSHUQY9D055/SquareSpace+Inset+Event+Image+%283%29.png",
       "neighborhood": "Southeast",
@@ -1824,7 +1566,7 @@
       "price": "unknown",
       "price_note": "",
       "source": "ai",
-      "id": "41795eaaa24b"
+      "id": "00b16fa2c07f"
     },
     {
       "title": "Microdose 7",
@@ -1871,7 +1613,7 @@
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-02-05",
-      "end_date": "2027-02-05",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
       "artists": [],
@@ -1890,7 +1632,7 @@
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-02-05",
-      "end_date": "2027-02-05",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
       "artists": [
@@ -1914,9 +1656,7 @@
       "end_date": "2027-03-28",
       "start_time": null,
       "end_time": null,
-      "artists": [
-        "Nengiren"
-      ],
+      "artists": [],
       "description": "",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/nengiren-solo",
       "image_url": "",
@@ -1932,12 +1672,10 @@
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-03-05",
-      "end_date": "2027-03-05",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
-      "artists": [
-        "Nengiren"
-      ],
+      "artists": [],
       "description": "",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/nengiren-solo",
       "image_url": "",
@@ -1975,7 +1713,7 @@
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-04-02",
-      "end_date": "2027-04-02",
+      "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
       "artists": [
@@ -2010,6 +1748,46 @@
       "price_note": "",
       "source": "ai",
       "id": "2f70b3f6bdde"
+    },
+    {
+      "title": "Austyn Taylor",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Austyn Taylor"
+      ],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/austyn-taylor",
+      "image_url": "https://i.shgcdn.com/431f2344-8adc-420f-8a12-71e7e834e8be/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "cd336529f20b"
+    },
+    {
+      "title": "Black Friday Bird Fair",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/black-friday-bird-fair?page=1",
+      "image_url": "https://i.shgcdn.com/819a1dd4-24c3-4b13-8167-ea619c6f0e38/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "1a4087c51be4"
     },
     {
       "title": "Flourish",
@@ -2052,7 +1830,7 @@
       "id": "bb0a0a66a8f4"
     },
     {
-      "title": "In Wild Company",
+      "title": "Lauren Richelieu — In Wild Company",
       "venue": "Antler Gallery",
       "event_type": "exhibition",
       "start_date": null,
@@ -2070,50 +1848,10 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "d7a187d42e33"
+      "id": "c57347821e8b"
     },
     {
-      "title": "Light Worship",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Meg Adamson"
-      ],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/meg-adamson-light-worship",
-      "image_url": "https://i.shgcdn.com/4de46c4a-e5ac-4a6f-8a76-fb0885e08cb7/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "fc72adead92a"
-    },
-    {
-      "title": "The Ribbon",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/the-ribbon-2026",
-      "image_url": "https://i.shgcdn.com/6a75426a-7a67-4aa9-a0e3-6d79d085c817/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "4676842f73fd"
-    },
-    {
-      "title": "To Let This Be Enough For Now",
+      "title": "Ricardo Ales — To Let This Be Enough For Now",
       "venue": "Antler Gallery",
       "event_type": "exhibition",
       "start_date": null,
@@ -2131,7 +1869,26 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "a19fd7c1f3e3"
+      "id": "67875c472c42"
+    },
+    {
+      "title": "The Ribbon 2026",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/the-ribbon-2026",
+      "image_url": "https://i.shgcdn.com/6a75426a-7a67-4aa9-a0e3-6d79d085c817/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "117f44a5912b"
     },
     {
       "title": "Allison Hmura — Places Between Us",
@@ -2144,7 +1901,7 @@
       "artists": [
         "Allison Hmura"
       ],
-      "description": "Hmura explores the relationship between anatomy and landscape in her artwork.",
+      "description": "Hmura explores the relationship between anatomy and landscape through her artwork.",
       "url": "https://www.blackfish.com/artist-selected/allison-hmura-selected-works",
       "image_url": "",
       "neighborhood": "Pearl",
@@ -2279,27 +2036,6 @@
       "id": "f7d98cebe549"
     },
     {
-      "title": "Home Sweet Home Ashley Anson",
-      "venue": "One Grand Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": "2026-12-04",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Ashley Anson"
-      ],
-      "description": "",
-      "url": "https://onegrandgallery.com/Ashley-Anson",
-      "image_url": "",
-      "neighborhood": "Central Eastside",
-      "address": "1000 E Burnside St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "adb7eecda9b1"
-    },
-    {
       "title": "Beyond the Gate: A Tale of Portland’s Historic Chinatowns",
       "venue": "Portland Chinatown Museum",
       "event_type": "exhibition",
@@ -2314,7 +2050,7 @@
       "neighborhood": "Old Town",
       "address": "127 NW 3rd Ave",
       "price": "ticketed",
-      "price_note": "$8 general admission",
+      "price_note": "$8 adult, $6 senior, $5 student, free for children under 12",
       "source": "ai",
       "id": "4f4143f686b1"
     },
@@ -2335,28 +2071,9 @@
       "neighborhood": "Old Town",
       "address": "127 NW 3rd Ave",
       "price": "ticketed",
-      "price_note": "$8 general admission",
+      "price_note": "$8 adult, $6 senior, $5 student, free for children under 12",
       "source": "ai",
       "id": "ca98d8ea264a"
-    },
-    {
-      "title": "Holiday Group Exhibition",
-      "venue": "Russo Lee Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://russoleegallery.com/exhibitions/holiday-group-exhibition3",
-      "image_url": "https://static-assets.artlogic.net/w_492,h_360,c_lfill/exhibit-e/5503474307a72ccf78018f28/1f959e7e29201f94135d1aad2320b503.jpeg",
-      "neighborhood": "Northwest",
-      "address": "805 NW 21st Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "d5eb2c6c9ec7"
     }
   ],
   "venue_report": [
@@ -2377,7 +2094,7 @@
     },
     {
       "venue": "Antler Gallery",
-      "events_found": 8,
+      "events_found": 9,
       "error": ""
     },
     {
@@ -2412,7 +2129,7 @@
     },
     {
       "venue": "Converge 45",
-      "events_found": 6,
+      "events_found": 1,
       "error": ""
     },
     {
@@ -2427,13 +2144,13 @@
     },
     {
       "venue": "Elizabeth Leach Gallery",
-      "events_found": 2,
-      "error": ""
+      "events_found": 0,
+      "error": "all pages failed to load"
     },
     {
       "venue": "Froelick Gallery",
-      "events_found": 3,
-      "error": ""
+      "events_found": 0,
+      "error": "all pages failed to load"
     },
     {
       "venue": "Gallery 114",
@@ -2448,7 +2165,7 @@
     {
       "venue": "Japanese American Museum of Oregon",
       "events_found": 0,
-      "error": "all pages failed to load"
+      "error": "page has almost no text (likely JavaScript-rendered)"
     },
     {
       "venue": "Jordan Schnitzer Museum of Art at PSU",
@@ -2457,8 +2174,8 @@
     },
     {
       "venue": "Laura Vincent Design & Gallery",
-      "events_found": 4,
-      "error": ""
+      "events_found": 0,
+      "error": "all pages failed to load"
     },
     {
       "venue": "Nationale",
@@ -2472,7 +2189,7 @@
     },
     {
       "venue": "One Grand Gallery",
-      "events_found": 3,
+      "events_found": 2,
       "error": ""
     },
     {
@@ -2512,7 +2229,7 @@
     },
     {
       "venue": "Portland Japanese Garden",
-      "events_found": 14,
+      "events_found": 5,
       "error": ""
     },
     {
@@ -2522,7 +2239,7 @@
     },
     {
       "venue": "Russo Lee Gallery",
-      "events_found": 3,
+      "events_found": 2,
       "error": ""
     },
     {
