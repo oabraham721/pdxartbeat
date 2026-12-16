@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:28:02-08:00",
-  "event_count": 117,
+  "generated_at": "2026-12-16T13:40:07-08:00",
+  "event_count": 116,
   "events": [
     {
       "title": "American Land",
@@ -30,7 +30,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition showcases works from the Spanish viceregal period in Central and South America.",
+      "description": "This exhibition features works from the Spanish viceregal period in Central and South America.",
       "url": "https://portlandartmuseum.org/event/highest-heaven/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/William-Sartain-The-Aqueduct-904x565.jpg",
       "neighborhood": "Downtown",
@@ -68,7 +68,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores the truth and honesty in portraiture during the Renaissance.",
+      "description": "This exhibition explores the truth and honesty in portraiture.",
       "url": "https://portlandartmuseum.org/event/facing-ourselves/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/George-Luks-Mike-the-Bite-904x565.jpg",
       "neighborhood": "Downtown",
@@ -163,7 +163,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A display of ephemera foregrounding the history of the Black visual arts community in Northeast Portland.",
+      "description": "A display of ephemera and an extended documentary trailer foregrounding the history of the Black visual arts community.",
       "url": "https://portlandartmuseum.org/event/black-arts-pdx-at-the-create-space/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/BAE-Activation-Mural-Final-R-904x565.jpg",
       "neighborhood": "Downtown",
@@ -420,7 +420,7 @@
       "artists": [
         "Rick Bartow"
       ],
-      "description": "Bartow’s self-portraits tell stories of pain, memory, and self-discovery.",
+      "description": "Bartow’s gift as a visual storyteller takes us on a narrative journey.",
       "url": "https://portlandartmuseum.org/event/rick-bartow-storyteller/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/09/Rick-Bartow-Dog-Pack-Series-904x565.jpg",
       "neighborhood": "Downtown",
@@ -517,7 +517,7 @@
       "artists": [
         "Todd McGrain"
       ],
-      "description": "Todd McGrain’s original bust of York was secretly installed on Mount Tabor in 2021.",
+      "description": "Todd McGrain’s original bust of York, the only African American member of the Lewis and Clark expedition.",
       "url": "https://portlandartmuseum.org/event/todd-mcgrain-debut-of-york/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/03/York-904x565.jpg",
       "neighborhood": "Downtown",
@@ -555,7 +555,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Nine Women Artists will feature the work of the artists shown in Katherine Ace’s portrait painting.",
+      "description": "Nine Women Artists will feature the work of artists inspired by Katherine Ace’s 9 Portraits.",
       "url": "https://portlandartmuseum.org/event/nine-women-artists/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/ACE279_9Portraits-904x565.jpg",
       "neighborhood": "Downtown",
@@ -656,7 +656,7 @@
       ],
       "description": "This exhibition introduces the artistry of Watanabe Sadao, who developed a unique stencil printing process.",
       "url": "https://portlandartmuseum.org/event/watanabe-sadao/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/07/Watanabe-Sadao-A-Modern-Madonna-904x565.jpg",
+      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/09/Rick-Bartow-Dog-Pack-Series-904x565.jpg",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -793,7 +793,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A holiday-focused show featuring works priced at $1,000 or less.",
+      "description": "A holiday-focused show featuring art priced at $1,000 or less.",
       "url": "https://www.rentalsalesgallery.com/events",
       "image_url": "https://s3-us-west-2.amazonaws.com/assets.pam.org/rsg/RSG-Events.jpg",
       "neighborhood": "Downtown",
@@ -865,6 +865,28 @@
       "id": "55ee38811455"
     },
     {
+      "title": "Confidants: Rick Bartow and Seiichi Hiroshima",
+      "venue": "Froelick Gallery",
+      "event_type": "exhibition",
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-30",
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Rick Bartow",
+        "Seiichi Hiroshima"
+      ],
+      "description": "Two close friends whose collaboration spanned decades.",
+      "url": "https://froelickgallery.com/exhibitions/153-confidants-rick-bartow-and-seiichi-hiroshima-two-close-friends-whose-collaboration-spanned-decades./overview/",
+      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/froelickgallery/images/view/0aef5c989e3b46e969206f42fe6c31fbj/froelickgallery-rick-bartow-bbj-amarylis-1999.jpg",
+      "neighborhood": "Pearl",
+      "address": "714 NW Davis St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "2a14566ce56f"
+    },
+    {
       "title": "Homing",
       "venue": "PDX Contemporary Art",
       "event_type": "exhibition",
@@ -896,7 +918,7 @@
       "artists": [],
       "description": "",
       "url": "https://www.blueskygallery.org/gallery-exhibitions/2026/in-their-own-words",
-      "image_url": "",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/58fbed77f5e2316109a0d3ed/1796077529731-BR75XQPBZPYUEF7X371D/2d.jpg",
       "neighborhood": "Pearl",
       "address": "122 NW 8th Ave",
       "price": "free",
@@ -905,7 +927,7 @@
       "id": "5e89cd9ae43a"
     },
     {
-      "title": "Present Perfect — Gallery 114 Member Show",
+      "title": "Present Perfect",
       "venue": "Gallery 114",
       "event_type": "exhibition",
       "start_date": "2026-12-03",
@@ -921,7 +943,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "1375ccc27f5e"
+      "id": "5ae4457f84a2"
     },
     {
       "title": "Northwest Masters Works from Estates & Private Collections",
@@ -974,7 +996,7 @@
       "artists": [
         "Nonamey"
       ],
-      "description": "A community fundraiser and art show featuring local artist Nonamey.",
+      "description": "A community fundraiser and art show featuring new works by Nonamey.",
       "url": "https://theblackgallerypdx.com/",
       "image_url": "",
       "neighborhood": "Pearl",
@@ -993,7 +1015,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A group exhibition featuring various artists.",
+      "description": "A group exhibition showcasing various artists.",
       "url": "https://carnationcontemporary.com/Opening-Up",
       "image_url": "https://freight.cargo.site/t/original/i/363e50ac699e704036214576d32e7f0a42c4ab87bcb40eaca65c9477c9a00f93/1---Sadie-Wechsler.jpg",
       "neighborhood": "North",
@@ -1002,6 +1024,65 @@
       "price_note": "",
       "source": "ai",
       "id": "c0601b8dce61"
+    },
+    {
+      "title": "42°42’1”N/73°6’51”W (Coordinates Vol. I)",
+      "venue": "Elizabeth Leach Gallery",
+      "event_type": "exhibition",
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-23",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "A suite of works from the Massachusetts Museum of Contemporary Art as part of the gallery's Project Wall program.",
+      "url": "https://www.elizabethleach.com/exhibitions/277-42421n-73651w-coordinates-vol.-i-print-wall-group-exhibition/overview/",
+      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2343/usr/images/exhibitions/main_image_override/277/printinstall.png",
+      "neighborhood": "Pearl",
+      "address": "417 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "34c7de4585bd"
+    },
+    {
+      "title": "COUNTRY",
+      "venue": "Elizabeth Leach Gallery",
+      "event_type": "exhibition",
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-23",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "A group exhibition featuring works of six renowned Australian Indigenous artists.",
+      "url": "https://www.elizabethleach.com/exhibitions/276-country-australian-indigenous-art-group-exhibition/overview/",
+      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2343/usr/images/exhibitions/main_image_override/276/countryinstall.png",
+      "neighborhood": "Pearl",
+      "address": "417 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "e19a06845965"
+    },
+    {
+      "title": "Field | Source | Deflector",
+      "venue": "Elizabeth Leach Gallery",
+      "event_type": "exhibition",
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-23",
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Michelle Ross"
+      ],
+      "description": "A collection of new paintings by Michelle Ross responding to various literary, visual, and natural references.",
+      "url": "https://www.elizabethleach.com/exhibitions/275-field-source-deflector-michelle-ross/overview/",
+      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2343/usr/images/exhibitions/main_image_override/275/rossinstall.png",
+      "neighborhood": "Pearl",
+      "address": "417 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "db6e9bdbe8ac"
     },
     {
       "title": "Teagan White: Wallowing",
@@ -1075,13 +1156,32 @@
       "artists": [],
       "description": "A welcoming gathering centering the experiences of BIPOC community members.",
       "url": "https://www.thelanternpdx.org/gatherings/honoring-grief-culture-community",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1796759435917-PL21CO4TMGWF83ACPAPM/SquareSpace%2BInset%2BEvent%2BImage%2B%252827%2529.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "fe5eda31f017"
+    },
+    {
+      "title": "Holiday Open House",
+      "venue": "Froelick Gallery",
+      "event_type": "other",
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "artists": [],
+      "description": "",
+      "url": "https://froelickgallery.com/exhibitions/",
+      "image_url": "",
+      "neighborhood": "Pearl",
+      "address": "714 NW Davis St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "a974f8051a38"
     },
     {
       "title": "Sip & Shop",
@@ -1092,7 +1192,7 @@
       "start_time": "12:00",
       "end_time": "15:00",
       "artists": [],
-      "description": "A festive gathering with refreshments to help with last-minute gift ideas for art-lovers.",
+      "description": "A festive gathering with refreshments for last-minute gift ideas for art-lovers.",
       "url": "https://www.gallery114.com/current-exhibition",
       "image_url": "https://images.squarespace-cdn.com/content/v1/67e04ef9f0b47c2f40e68096/343485b5-e91d-4b61-b98c-30adba9f5ec0/G114+logo+with+white+stroke+8.7.22.jpg?format=1500w",
       "neighborhood": "Pearl",
@@ -1113,9 +1213,9 @@
       "artists": [
         "Crosstalk"
       ],
-      "description": "Celebrate the joy of the holiday season with the music of A Charlie Brown Christmas.",
+      "description": "Celebrate the joy of the holiday season with the timeless music of A Charlie Brown Christmas.",
       "url": "https://www.thelanternpdx.org/gatherings/charlie-brown-christmas",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794346140259-7M0PVK3MCQXILGAQ01R5/SquareSpace+Inset+Event+Image+%287%29.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
@@ -1153,7 +1253,7 @@
       "artists": [],
       "description": "An evening of music and poetry honoring grief and the longest night of the year.",
       "url": "https://www.thelanternpdx.org/gatherings/liminal-longest-night",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1795554727103-WNWQS6L0E9IHQ1BRDJPO/SquareSpace+Inset+Event+Image+%2823%29.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
@@ -1170,7 +1270,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Join a guided mindfulness tour through the garden.",
+      "description": "Join a guided mindfulness tour of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour/2026-12-27/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1208,7 +1308,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Exclusive access for members on New Year’s Day.",
+      "description": "Exclusive access for members on New Year's Day.",
       "url": "https://japanesegarden.org/pjg-events/new-years-day-members-only/2027-01-01/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1334,10 +1434,12 @@
       "end_date": "2027-01-07",
       "start_time": "19:00",
       "end_time": "20:00",
-      "artists": [],
-      "description": "A restorative experience designed for deep relaxation and energetic balance.",
+      "artists": [
+        "Lux Aura Energetic Wellness"
+      ],
+      "description": "A restorative experience designed to encourage deep relaxation and energetic balance.",
       "url": "https://www.thelanternpdx.org/gatherings/soundbath-reiki",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1796951167006-6DO91LFN1N7WRL8W3C1F/Rio_Singing.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
@@ -1442,7 +1544,7 @@
       ],
       "description": "Join Ríomas for a song circle before their transition to New Mexico.",
       "url": "https://www.thelanternpdx.org/gatherings/farewell-song-circle",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794343655452-923T1HMNPWSHUQY9D055/SquareSpace+Inset+Event+Image+%283%29.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
@@ -1478,7 +1580,7 @@
       "start_time": "13:15",
       "end_time": "14:30",
       "artists": [],
-      "description": "Another opportunity to enjoy Koto music.",
+      "description": "Enjoy another performance by Oregon Koto-Kai.",
       "url": "https://japanesegarden.org/pjg-events/cultural-performance-oregon-koto-kai-2/2027-01-09/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1516,7 +1618,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Join another mindfulness tour through the garden.",
+      "description": "Join a guided mindfulness tour of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour-2/2027-01-10/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1535,7 +1637,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Celebrate the Japanese New Year with festivities.",
+      "description": "Celebrate the Japanese New Year at the O-Shogatsu Festival.",
       "url": "https://japanesegarden.org/pjg-events/o-shogatsu-festival-japanese-new-year/2027-01-10/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1554,7 +1656,7 @@
       "start_time": "13:15",
       "end_time": "14:30",
       "artists": [],
-      "description": "Experience the traditional Japanese tea ceremony.",
+      "description": "Experience the art of the Japanese tea ceremony.",
       "url": "https://japanesegarden.org/pjg-events/cultural-demonstration-tea-ceremony-2/2027-01-13/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1575,7 +1677,7 @@
       "artists": [],
       "description": "An immersive aura photography experience capturing the human energy field.",
       "url": "https://www.thelanternpdx.org/gatherings/aura-photography",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794343655452-923T1HMNPWSHUQY9D055/SquareSpace+Inset+Event+Image+%283%29.png",
+      "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
       "price": "free",
@@ -1629,9 +1731,7 @@
       "end_date": null,
       "start_time": "13:15",
       "end_time": "14:30",
-      "artists": [
-        "Maido Mind"
-      ],
+      "artists": [],
       "description": "Enjoy a unique performance featuring traditional Japanese instruments.",
       "url": "https://japanesegarden.org/pjg-events/cultural-performance-shinobue-flute-tsugaru-shamisen-piano-performance-by-maido-mind-2/2027-01-22/",
       "image_url": "",
@@ -1651,7 +1751,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Another mindfulness tour through the garden.",
+      "description": "Join a guided mindfulness tour of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour-2/2027-01-24/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1670,7 +1770,7 @@
       "start_time": "13:15",
       "end_time": "14:30",
       "artists": [],
-      "description": "Experience the traditional Japanese tea ceremony.",
+      "description": "Experience the art of the Japanese tea ceremony.",
       "url": "https://japanesegarden.org/pjg-events/cultural-demonstration-tea-ceremony-2/2027-01-27/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1729,7 +1829,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "In a society that often equates bigger with better, miniature art invites us to experience the power of small.",
+      "description": "Miniature art invites us to experience the power of small.",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/microdose-7",
       "image_url": "",
       "neighborhood": "Alberta",
@@ -1994,7 +2094,7 @@
       "artists": [],
       "description": "Opening reception for The Gift Show featuring local artists.",
       "url": "https://www.albertastreetgallery.com/events.html",
-      "image_url": "https://www.albertastreetgallery.com/uploads/1/9/1/0/19101421/giftshow3_1.jpg",
+      "image_url": "",
       "neighborhood": "Alberta",
       "address": "1829 NE Alberta St",
       "price": "free",
@@ -2003,64 +2103,7 @@
       "id": "e85db5d13ca9"
     },
     {
-      "title": "Affinity",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/affinity",
-      "image_url": "https://i.shgcdn.com/dcda2512-226b-4788-8f5d-51822979f879/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "2f70b3f6bdde"
-    },
-    {
-      "title": "Flourish",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/kim-slate-flourish",
-      "image_url": "https://i.shgcdn.com/3334c34e-0a9a-4249-8821-cbc66906ddf3/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "9dcf57722df4"
-    },
-    {
-      "title": "In Dreams",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/in-dreams",
-      "image_url": "https://i.shgcdn.com/c61b1389-e41b-41a9-aeca-968521fc9777/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "bb0a0a66a8f4"
-    },
-    {
-      "title": "In Wild Company",
+      "title": "Susannah Kelly Art Award 2026",
       "venue": "Antler Gallery",
       "event_type": "exhibition",
       "start_date": null,
@@ -2068,49 +2111,11 @@
       "start_time": null,
       "end_time": null,
       "artists": [
-        "Lauren Richelieu"
+        "Ricardo Ales",
+        "Lauren Richelieu",
+        "Austyn Taylor"
       ],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/lauren-richelieu-in-wild-company",
-      "image_url": "https://i.shgcdn.com/af81aa77-57d6-4a81-9377-9640f0b761f6/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "d7a187d42e33"
-    },
-    {
-      "title": "Light Worship",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Meg Adamson"
-      ],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/meg-adamson-light-worship",
-      "image_url": "https://i.shgcdn.com/4de46c4a-e5ac-4a6f-8a76-fb0885e08cb7/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "fc72adead92a"
-    },
-    {
-      "title": "The Ribbon 2026",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
+      "description": "Featuring works by the winners of the Susannah Kelly Art Award.",
       "url": "https://www.antlerpdx.com/collections/the-ribbon-2026",
       "image_url": "https://i.shgcdn.com/6a75426a-7a67-4aa9-a0e3-6d79d085c817/-/format/auto/-/quality/normal/",
       "neighborhood": "Alberta",
@@ -2118,28 +2123,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "117f44a5912b"
-    },
-    {
-      "title": "To Let This Be Enough For Now",
-      "venue": "Antler Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Ricardo Ales"
-      ],
-      "description": "",
-      "url": "https://www.antlerpdx.com/collections/ricardo-ales-to-let-this-be-enough-for-now",
-      "image_url": "https://i.shgcdn.com/5093c4d7-4765-4c23-b3c7-e543e37a9f42/-/format/auto/-/quality/normal/",
-      "neighborhood": "Alberta",
-      "address": "2714 NE Alberta St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "a19fd7c1f3e3"
+      "id": "52feeeaf6805"
     },
     {
       "title": "Allison Hmura — Places Between Us",
@@ -2154,7 +2138,7 @@
       ],
       "description": "Hmura explores the relationship between anatomy and landscape in her artwork.",
       "url": "https://www.blackfish.com/artist-selected/allison-hmura-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_190f1d212d1b4c89a9cb88090788d468~mv2.jpg/v1/fill/w_336,h_252,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
+      "image_url": "https://static.wixstatic.com/media/ee36d1_8fc4a127245a4b8c8717aecd0bc67b13~mv2.png/v1/fill/w_249,h_252,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.png",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2175,7 +2159,7 @@
       ],
       "description": "Escobar’s work connects the seasonal routes of species with the journeys of human migration.",
       "url": "https://www.blackfish.com/artist-selected/angennette-escobar-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg/v1/fill/w_777,h_66,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg",
+      "image_url": "https://static.wixstatic.com/media/ee36d1_f1a0e52be6fc420cae5021cac299db65~mv2.jpg/v1/fill/w_347,h_247,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2194,7 +2178,7 @@
       "artists": [
         "Benjamin Mefford"
       ],
-      "description": "Mefford's sculptures express moments of promise through an organic carving process.",
+      "description": "Mefford's abstract sculptures express moments of promise through organic free carving.",
       "url": "https://www.blackfish.com/artist-selected/benjamin-mefford-selected-works",
       "image_url": "https://static.wixstatic.com/media/e8e512_d91012132f9a4462a220e9ab802fb4f0~mv2.jpg/v1/fill/w_336,h_252,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
@@ -2236,9 +2220,9 @@
       "artists": [
         "Monica Mitchell"
       ],
-      "description": "Mitchell's installation illuminates a reality she discovered after her ADHD diagnosis.",
+      "description": "Mitchell's installation illuminates her reality following her recent ADHD diagnosis.",
       "url": "https://www.blackfish.com/artist-selected/monica-mitchell-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg/v1/fill/w_777,h_66,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg",
+      "image_url": "https://static.wixstatic.com/media/ee36d1_f1a0e52be6fc420cae5021cac299db65~mv2.jpg/v1/fill/w_347,h_247,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2343,12 +2327,12 @@
     },
     {
       "venue": "Antler Gallery",
-      "events_found": 8,
+      "events_found": 2,
       "error": ""
     },
     {
       "venue": "Augen Gallery",
-      "events_found": 3,
+      "events_found": 7,
       "error": ""
     },
     {
@@ -2378,7 +2362,7 @@
     },
     {
       "venue": "Converge 45",
-      "events_found": 8,
+      "events_found": 0,
       "error": ""
     },
     {
@@ -2393,13 +2377,13 @@
     },
     {
       "venue": "Elizabeth Leach Gallery",
-      "events_found": 0,
-      "error": "all pages failed to load"
+      "events_found": 3,
+      "error": ""
     },
     {
       "venue": "Froelick Gallery",
-      "events_found": 0,
-      "error": "all pages failed to load"
+      "events_found": 3,
+      "error": ""
     },
     {
       "venue": "Gallery 114",
@@ -2423,8 +2407,8 @@
     },
     {
       "venue": "Laura Vincent Design & Gallery",
-      "events_found": 0,
-      "error": "all pages failed to load"
+      "events_found": 10,
+      "error": ""
     },
     {
       "venue": "Nationale",
