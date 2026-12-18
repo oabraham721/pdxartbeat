@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:19:50-08:00",
-  "event_count": 107,
+  "generated_at": "2026-12-18T10:04:00-08:00",
+  "event_count": 119,
   "events": [
     {
       "title": "American Land",
@@ -49,7 +49,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
+      "description": "Conversations in Clay presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
       "url": "https://portlandartmuseum.org/event/conversations-in-clay/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/Archangel-Gabriel-904x565.jpg",
       "neighborhood": "Downtown",
@@ -203,7 +203,7 @@
       "artists": [],
       "description": "Heaven and Earth spotlights powerful works of art in the Museum’s collections, spanning creative practices in China across several millennia.",
       "url": "https://portlandartmuseum.org/event/heaven-and-earth-chinese-art-from-the-collections/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/Zhenmushou-904x565.jpg",
+      "image_url": "",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -279,7 +279,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores the porous boundaries between art, craft, design, and labor.",
+      "description": "Makers illuminates the virtuosity of maker and material in Japan.",
       "url": "https://portlandartmuseum.org/event/makers-the-culture-of-craft/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/Kogie-Kamejo-Incense-burner-904x565.jpg",
       "neighborhood": "Downtown",
@@ -498,7 +498,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores diverse expressions of Buddhist visual culture in this region from the 6th to 21st centuries.",
+      "description": "Featuring sculpture, calligraphy, painting, photography, and more, the exhibition explores diverse expressions of Buddhist visual culture.",
       "url": "https://portlandartmuseum.org/event/word-in-flower-arts-of-buddhism/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/feature-Jang-Jin-ik-Fulfillment-of-Emptiness-904x565.jpg",
       "neighborhood": "Downtown",
@@ -618,7 +618,7 @@
       "artists": [
         "Yinka Ilori"
       ],
-      "description": "Internationally acclaimed British-Nigerian artist Yinka Ilori has designed a monumental work of asphalt art to fill the street.",
+      "description": "Internationally acclaimed British-Nigerian artist Yinka Ilori has designed a monumental work of asphalt art.",
       "url": "https://portlandartmuseum.org/event/yinka-ilori-mountains-full-of-blessings/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/Mountains-Full-of-Blessings-v3-904x565.jpg",
       "neighborhood": "Downtown",
@@ -711,7 +711,7 @@
       "venue": "Portland Japanese Garden",
       "event_type": "exhibition",
       "start_date": "2026-10-29",
-      "end_date": "2027-01-18",
+      "end_date": "2027-02-22",
       "start_time": null,
       "end_time": null,
       "artists": [
@@ -797,7 +797,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A holiday-focused show featuring art priced at $1,000 or less.",
+      "description": "A holiday-focused show featuring works priced at $1,000 or less.",
       "url": "https://www.rentalsalesgallery.com/events",
       "image_url": "https://s3-us-west-2.amazonaws.com/assets.pam.org/rsg/RSG-Events.jpg",
       "neighborhood": "Downtown",
@@ -837,7 +837,7 @@
       "start_time": "11:00",
       "end_time": "19:00",
       "artists": [],
-      "description": "A showcase of original art pieces from 30 artists for the holiday season.",
+      "description": "A showcase of hundreds of original art pieces by 30 artists for the holiday season.",
       "url": "https://www.albertastreetgallery.com/events.html",
       "image_url": "https://www.albertastreetgallery.com/uploads/1/9/1/0/19101421/giftshow3_1.jpg",
       "neighborhood": "Alberta",
@@ -880,7 +880,7 @@
         "Rick Bartow",
         "Seiichi Hiroshima"
       ],
-      "description": "A collaboration spanning decades between two close friends.",
+      "description": "Two close friends whose collaboration spanned decades.",
       "url": "https://froelickgallery.com/exhibitions/153-confidants-rick-bartow-and-seiichi-hiroshima-two-close-friends-whose-collaboration-spanned-decades./overview/",
       "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/froelickgallery/images/view/0aef5c989e3b46e969206f42fe6c31fbj/froelickgallery-rick-bartow-bbj-amarylis-1999.jpg",
       "neighborhood": "Pearl",
@@ -931,7 +931,7 @@
       "id": "5e89cd9ae43a"
     },
     {
-      "title": "Present Perfect — Gallery 114 Member Show",
+      "title": "Present Perfect",
       "venue": "Gallery 114",
       "event_type": "exhibition",
       "start_date": "2026-12-03",
@@ -939,7 +939,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Gallery 114 presents its annual holiday members’ show featuring works from all current members.",
+      "description": "Gallery 114's annual holiday members’ show featuring works from current members.",
       "url": "https://www.gallery114.com/current-exhibition",
       "image_url": "https://images.squarespace-cdn.com/content/v1/67e04ef9f0b47c2f40e68096/343485b5-e91d-4b61-b98c-30adba9f5ec0/G114+logo+with+white+stroke+8.7.22.jpg?format=1500w",
       "neighborhood": "Pearl",
@@ -947,7 +947,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "1375ccc27f5e"
+      "id": "5ae4457f84a2"
     },
     {
       "title": "Northwest Masters Works from Estates & Private Collections",
@@ -1000,7 +1000,7 @@
       "artists": [
         "Nonamey"
       ],
-      "description": "A community fundraiser and art show featuring local artist Nonamey.",
+      "description": "An art show fundraiser featuring new works by Nonamey to benefit community activist Danialle.",
       "url": "https://theblackgallerypdx.com/",
       "image_url": "",
       "neighborhood": "Pearl",
@@ -1019,7 +1019,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A group exhibition featuring various artists.",
+      "description": "A group exhibition.",
       "url": "https://carnationcontemporary.com/Opening-Up",
       "image_url": "https://freight.cargo.site/t/original/i/363e50ac699e704036214576d32e7f0a42c4ab87bcb40eaca65c9477c9a00f93/1---Sadie-Wechsler.jpg",
       "neighborhood": "North",
@@ -1030,11 +1030,11 @@
       "id": "c0601b8dce61"
     },
     {
-      "title": "42°42’1”N/73°6’51”W (Coordinates Vol. I)",
+      "title": "42°42’1”N/73°6’51”W (Coordinates Vol. I) Print Wall Group Exhibition",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
-      "end_date": "2027-01-23",
+      "end_date": "2027-01-30",
       "start_time": null,
       "end_time": null,
       "artists": [],
@@ -1046,14 +1046,14 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "34c7de4585bd"
+      "id": "f3ac59cecc78"
     },
     {
-      "title": "COUNTRY",
+      "title": "COUNTRY Australian Indigenous Art Group Exhibition",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
-      "end_date": "2027-01-23",
+      "end_date": "2027-01-30",
       "start_time": null,
       "end_time": null,
       "artists": [],
@@ -1065,14 +1065,14 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "e19a06845965"
+      "id": "2bfb271d9d75"
     },
     {
-      "title": "Field | Source | Deflector",
+      "title": "Field | Source | Deflector Michelle Ross",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
-      "end_date": "2027-01-23",
+      "end_date": "2027-01-30",
       "start_time": null,
       "end_time": null,
       "artists": [
@@ -1086,7 +1086,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "db6e9bdbe8ac"
+      "id": "a618ed49a83f"
     },
     {
       "title": "Teagan White: Wallowing",
@@ -1150,6 +1150,48 @@
       "id": "152eb9dbeeee"
     },
     {
+      "title": "Holly Osborne | THX FOR SHOWING ME THAT",
+      "venue": "Chefas Projects",
+      "event_type": "exhibition",
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Holly Osborne"
+      ],
+      "description": "",
+      "url": "https://www.stephaniechefas.com/holly-osborne-thx-for-showing-me-that",
+      "image_url": "",
+      "neighborhood": "Central Eastside",
+      "address": "134 SE Taylor St, Suite 203",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "b37ad999b883"
+    },
+    {
+      "title": "Nate Orton | SUN TO SUN",
+      "venue": "Chefas Projects",
+      "event_type": "exhibition",
+      "start_date": "2026-12-18",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Nate Orton"
+      ],
+      "description": "",
+      "url": "https://www.stephaniechefas.com/nate-orton-sun-to-sun",
+      "image_url": "",
+      "neighborhood": "Central Eastside",
+      "address": "134 SE Taylor St, Suite 203",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "73bf8b3035d4"
+    },
+    {
       "title": "Holiday Open House",
       "venue": "Froelick Gallery",
       "event_type": "other",
@@ -1177,7 +1219,7 @@
       "start_time": "12:00",
       "end_time": "15:00",
       "artists": [],
-      "description": "A festive gathering with refreshments to help with last-minute gift ideas for art-lovers.",
+      "description": "A festive gathering with refreshments for last-minute gift ideas for art-lovers.",
       "url": "https://www.gallery114.com/current-exhibition",
       "image_url": "https://images.squarespace-cdn.com/content/v1/67e04ef9f0b47c2f40e68096/343485b5-e91d-4b61-b98c-30adba9f5ec0/G114+logo+with+white+stroke+8.7.22.jpg?format=1500w",
       "neighborhood": "Pearl",
@@ -1372,46 +1414,6 @@
       "id": "274fa2b57dc1"
     },
     {
-      "title": "Michele Russo Bathers & The Female Form",
-      "venue": "Russo Lee Gallery",
-      "event_type": "exhibition",
-      "start_date": "2027-01-07",
-      "end_date": "2027-01-30",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Michele Russo"
-      ],
-      "description": "",
-      "url": "https://russoleegallery.com/exhibitions/michele-russo8",
-      "image_url": "https://static-assets.artlogic.net/w_680,h_500,c_lfill/exhibit-e/5503474307a72ccf78018f28/4b42dd8eff1cc04341ac4bc970fcf320.jpeg",
-      "neighborhood": "Northwest",
-      "address": "805 NW 21st Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "6f291b2e9a1d"
-    },
-    {
-      "title": "Northwest Masters — Part II Works from Estates & Private Collections",
-      "venue": "Russo Lee Gallery",
-      "event_type": "exhibition",
-      "start_date": "2027-01-07",
-      "end_date": "2027-01-30",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://russoleegallery.com/exhibitions/northwest-masters-part-ii",
-      "image_url": "https://static-assets.artlogic.net/w_680,h_500,c_lfill/exhibit-e/5503474307a72ccf78018f28/6c5fff5a5dcd797caa0cc85ffe2d5cc8.jpeg",
-      "neighborhood": "Northwest",
-      "address": "805 NW 21st Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "44c1046532e5"
-    },
-    {
       "title": "Soundbath & Reiki with Lux Aura Energetic Wellness",
       "venue": "The Lantern",
       "event_type": "workshop",
@@ -1427,10 +1429,29 @@
       "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794592048732-WG0SGL3E6IR4TYND7LPN/SquareSpace+Inset+Event+Image+%2815%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "free",
+      "price": "unknown",
       "price_note": "",
       "source": "ai",
       "id": "a2c3fdc03c91"
+    },
+    {
+      "title": "First Thursday: Be My Guest",
+      "venue": "Waterstone Gallery",
+      "event_type": "art_walk",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "artists": [],
+      "description": "",
+      "url": "https://waterstonegallery.com/gallery-events",
+      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
+      "neighborhood": "Pearl",
+      "address": "124 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "363170fedbfa"
     },
     {
       "title": "Matt Schu 2027",
@@ -1517,27 +1538,6 @@
       "id": "b069569119a0"
     },
     {
-      "title": "Farewell and New Beginnings: A Song Circle Honoring Transitions",
-      "venue": "The Lantern",
-      "event_type": "performance",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-08",
-      "start_time": "19:00",
-      "end_time": "21:00",
-      "artists": [
-        "Ríomas"
-      ],
-      "description": "Join Ríomas for one last song circle before their transition to New Mexico, honoring the past and celebrating the present.",
-      "url": "https://www.thelanternpdx.org/gatherings/farewell-song-circle",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1796951167006-6DO91LFN1N7WRL8W3C1F/Rio_Singing.png",
-      "neighborhood": "Southeast",
-      "address": "2828 SE Stephens St",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "0b3785a96c53"
-    },
-    {
       "title": "A Person Ssspeaking",
       "venue": "Oregon Contemporary",
       "event_type": "exhibition",
@@ -1548,7 +1548,7 @@
       "artists": [],
       "description": "An upcoming exhibition curated by Luke Wyland and Aidan Sank.",
       "url": "https://www.oregoncontemporary.org/luke-wyland-a-person-ssspeaking",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/e12ce907-3179-45cf-946b-17bf4ebaaee2/Screenshot+2026-12-10+at+3.53.44%E2%80%AFPM.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/bab79734-e0ab-4235-95f0-9f9db0122bf5/Sanctuary+Banners+SSP+%283%29.jpg",
       "neighborhood": "North",
       "address": "8371 N Interstate Ave",
       "price": "free",
@@ -1603,7 +1603,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Join a guided mindfulness tour of the garden.",
+      "description": "Join another mindfulness tour of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour-2/2027-01-10/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1665,7 +1665,7 @@
       "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794506777729-GQQQGA9JJCCRCXFQAJTQ/SquareSpace+Inset+Event+Image+%2812%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "free",
+      "price": "unknown",
       "price_note": "",
       "source": "ai",
       "id": "41795eaaa24b"
@@ -1698,15 +1698,110 @@
       "start_time": "18:30",
       "end_time": "21:30",
       "artists": [],
-      "description": "A night for singing through heartbreak and honoring those who are no longer here.",
+      "description": "A night for singing through heartbreak, missing someone, or simply enjoying music.",
       "url": "https://www.thelanternpdx.org/gatherings/karaoke-party",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794343655452-923T1HMNPWSHUQY9D055/SquareSpace+Inset+Event+Image+%283%29.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794604560130-3LYFG0M53FC7GBVIICV6/SquareSpace+Inset+Event+Image+%2819%29.png",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "free",
+      "price": "unknown",
       "price_note": "",
       "source": "ai",
       "id": "6899b7129d38"
+    },
+    {
+      "title": "Opening Reception: Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "opening_reception",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Opening reception for Analog Printmaking in a Digital Age.",
+      "url": "https://www.lclark.edu/calendars/events/event/418526-analog-printmaking-in-a-digital-age-opening",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "cffacab480e8"
+    },
+    {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418473-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "14da73b0b61a"
+    },
+    {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418474-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "062378c83fe9"
+    },
+    {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418475-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "22cd5ff288f7"
+    },
+    {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418476-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "adb2907ba8ba"
     },
     {
       "title": "Daniel Duford // Emergence: Divinations and Annunciations",
@@ -1735,9 +1830,7 @@
       "end_date": null,
       "start_time": "13:15",
       "end_time": "14:30",
-      "artists": [
-        "Maido Mind"
-      ],
+      "artists": [],
       "description": "Enjoy a unique performance featuring traditional Japanese instruments.",
       "url": "https://japanesegarden.org/pjg-events/cultural-performance-shinobue-flute-tsugaru-shamisen-piano-performance-by-maido-mind-2/2027-01-22/",
       "image_url": "",
@@ -1749,6 +1842,44 @@
       "id": "6a93fe7734d3"
     },
     {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418477-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "f35a54a2dea0"
+    },
+    {
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
+      "event_type": "exhibition",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418478-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "c99da0d55a60"
+    },
+    {
       "title": "Mindfulness Tour",
       "venue": "Portland Japanese Garden",
       "event_type": "other",
@@ -1757,7 +1888,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Join a guided mindfulness tour of the garden.",
+      "description": "Join another mindfulness tour of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour-2/2027-01-24/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1766,6 +1897,25 @@
       "price_note": "",
       "source": "ai",
       "id": "d856710b3790"
+    },
+    {
+      "title": "Artist Meet & Greet",
+      "venue": "Waterstone Gallery",
+      "event_type": "other",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
+      "url": "https://waterstonegallery.com/gallery-events",
+      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
+      "neighborhood": "Pearl",
+      "address": "124 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "f38c036201f9"
     },
     {
       "title": "Cultural Demonstration: Tea Ceremony",
@@ -1886,6 +2036,27 @@
       "id": "72f1e0a9c09b"
     },
     {
+      "title": "Portrait of an Elm: Sketch & Watercolor with Molly Chidsey",
+      "venue": "The Lantern",
+      "event_type": "workshop",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "start_time": "13:00",
+      "end_time": "16:00",
+      "artists": [
+        "Molly Chidsey"
+      ],
+      "description": "A hands-on art workshop inspired by a special Camper Down Elm tree at The Lantern.",
+      "url": "https://www.thelanternpdx.org/gatherings/illustration-workshop",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/67ffee7f13776e61fd82546d/1794604560130-3LYFG0M53FC7GBVIICV6/SquareSpace+Inset+Event+Image+%2819%29.png",
+      "neighborhood": "Southeast",
+      "address": "2828 SE Stephens St",
+      "price": "unknown",
+      "price_note": "",
+      "source": "ai",
+      "id": "24effa48917e"
+    },
+    {
       "title": "Nengiren",
       "venue": "Nucleus Portland",
       "event_type": "exhibition",
@@ -1924,7 +2095,7 @@
       "id": "0065d68c131a"
     },
     {
-      "title": "Susannah Kelly Art Award 2026",
+      "title": "Austyn Taylor",
       "venue": "Antler Gallery",
       "event_type": "exhibition",
       "start_date": null,
@@ -1932,11 +2103,70 @@
       "start_time": null,
       "end_time": null,
       "artists": [
-        "Ricardo Ales",
-        "Lauren Richelieu",
         "Austyn Taylor"
       ],
-      "description": "Featuring works by the winners of the Susannah Kelly Art Award.",
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/austyn-taylor",
+      "image_url": "https://i.shgcdn.com/431f2344-8adc-420f-8a12-71e7e834e8be/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "cd336529f20b"
+    },
+    {
+      "title": "Lauren Richelieu — In Wild Company",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Lauren Richelieu"
+      ],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/lauren-richelieu-in-wild-company",
+      "image_url": "https://i.shgcdn.com/af81aa77-57d6-4a81-9377-9640f0b761f6/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "c57347821e8b"
+    },
+    {
+      "title": "Ricardo Ales — To Let This Be Enough For Now",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Ricardo Ales"
+      ],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/ricardo-ales-to-let-this-be-enough-for-now",
+      "image_url": "https://i.shgcdn.com/5093c4d7-4765-4c23-b3c7-e543e37a9f42/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "67875c472c42"
+    },
+    {
+      "title": "The Ribbon",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
       "url": "https://www.antlerpdx.com/collections/the-ribbon-2026",
       "image_url": "https://i.shgcdn.com/6a75426a-7a67-4aa9-a0e3-6d79d085c817/-/format/auto/-/quality/normal/",
       "neighborhood": "Alberta",
@@ -1944,7 +2174,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "52feeeaf6805"
+      "id": "4676842f73fd"
     },
     {
       "title": "Allison Hmura — Places Between Us",
@@ -1959,7 +2189,7 @@
       ],
       "description": "Hmura explores the relationship between anatomy and landscape through her artwork.",
       "url": "https://www.blackfish.com/artist-selected/allison-hmura-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_e0d98ed9750c4694a352f20680ae3930~mv2.png/v1/fill/w_126,h_118,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BFG_LOGO_Fish.png",
+      "image_url": "",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -1980,7 +2210,7 @@
       ],
       "description": "Escobar’s work connects the seasonal routes of species with the journeys of human migration.",
       "url": "https://www.blackfish.com/artist-selected/angennette-escobar-selected-works",
-      "image_url": "https://static.wixstatic.com/media/ee36d1_f1a0e52be6fc420cae5021cac299db65~mv2.jpg/v1/fill/w_347,h_247,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
+      "image_url": "https://static.wixstatic.com/media/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg/v1/fill/w_777,h_66,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -1999,9 +2229,9 @@
       "artists": [
         "Benjamin Mefford"
       ],
-      "description": "Mefford's abstract sculptures express moments of promise through an organic carving process.",
+      "description": "Mefford's abstract sculptures express moments of promise through organic free carving.",
       "url": "https://www.blackfish.com/artist-selected/benjamin-mefford-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_d91012132f9a4462a220e9ab802fb4f0~mv2.jpg/v1/fill/w_126,h_118,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BFG_LOGO_Fish.jpg",
+      "image_url": "https://static.wixstatic.com/media/e8e512_d91012132f9a4462a220e9ab802fb4f0~mv2.jpg/v1/fill/w_336,h_252,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2022,7 +2252,7 @@
       ],
       "description": "Molina creates multilayered representations connecting different narratives through mixed media.",
       "url": "https://www.blackfish.com/artist-selected/carlos-molina-selected-works",
-      "image_url": "https://static.wixstatic.com/media/e8e512_a0172df457284d6f9ced4bb2edbc69e2~mv2.jpg/v1/fill/w_126,h_118,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BFG_LOGO_Fish.jpg",
+      "image_url": "https://static.wixstatic.com/media/e8e512_a0172df457284d6f9ced4bb2edbc69e2~mv2.jpg/v1/fill/w_347,h_222,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2041,9 +2271,9 @@
       "artists": [
         "Monica Mitchell"
       ],
-      "description": "Mitchell's installation illuminates her reality post-ADHD diagnosis through drawing and assemblage.",
+      "description": "Mitchell's installation illuminates her reality following her recent ADHD diagnosis.",
       "url": "https://www.blackfish.com/artist-selected/monica-mitchell-selected-works",
-      "image_url": "https://static.wixstatic.com/media/ee36d1_f1a0e52be6fc420cae5021cac299db65~mv2.jpg/v1/fill/w_347,h_247,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
+      "image_url": "https://static.wixstatic.com/media/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg/v1/fill/w_777,h_66,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e8e512_4dcd391dc5944026a8ae9e4b314f2c04~mv2.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2090,44 +2320,42 @@
       "id": "f69a014e7f60"
     },
     {
-      "title": "Beyond the Gate: A Tale of Portland’s Historic Chinatowns",
-      "venue": "Portland Chinatown Museum",
+      "title": "Analog Printmaking in a Digital Age",
+      "venue": "Hoffman Gallery (Lewis & Clark)",
       "event_type": "exhibition",
       "start_date": null,
       "end_date": null,
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "",
-      "url": "https://www.portlandchinatownmuseum.org/exhibitions/beyond-the-gate/",
-      "image_url": "https://www.portlandchinatownmuseum.org/wp-content/uploads/2020/08/1_BTGAltar-1-e1603149272112.jpg",
-      "neighborhood": "Old Town",
-      "address": "127 NW 3rd Ave",
-      "price": "ticketed",
-      "price_note": "$8 adult, $6 senior, $5 student, free for children under 12",
+      "description": "Analog Printmaking in a Digital Age celebrates the craftsmanship, creative experimentation, and evolving techniques that bridge traditional printmaking and contemporary digital innovation.",
+      "url": "https://www.lclark.edu/calendars/events/event/418473-analog-printmaking-in-a-digital-age",
+      "image_url": "https://www.lclark.edu/live/image/gid/225/width/800/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
+      "neighborhood": "Southwest",
+      "address": "615 S Palatine Hill Rd",
+      "price": "free",
+      "price_note": "",
       "source": "ai",
-      "id": "4f4143f686b1"
+      "id": "ced0b1501de2"
     },
     {
-      "title": "Dale Hom: Chinese Pioneers of the Western Frontier",
-      "venue": "Portland Chinatown Museum",
+      "title": "Be My Guest",
+      "venue": "Waterstone Gallery",
       "event_type": "exhibition",
       "start_date": null,
       "end_date": null,
       "start_time": null,
       "end_time": null,
-      "artists": [
-        "Dale Hom"
-      ],
-      "description": "",
-      "url": "https://www.portlandchinatownmuseum.org/exhibitions/dale-hom-chinese-pioneers-of-the-western-frontier/",
-      "image_url": "https://www.portlandchinatownmuseum.org/wp-content/uploads/2026/10/IMG_2656-copy.webp",
-      "neighborhood": "Old Town",
-      "address": "127 NW 3rd Ave",
-      "price": "ticketed",
-      "price_note": "$8 adult, $6 senior, $5 student, free for children under 12",
+      "artists": [],
+      "description": "Group show featuring gallery members and their guests.",
+      "url": "https://waterstonegallery.com/exhibitions",
+      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
+      "neighborhood": "Pearl",
+      "address": "124 NW 9th Ave",
+      "price": "free",
+      "price_note": "",
       "source": "ai",
-      "id": "ca98d8ea264a"
+      "id": "fbe64a39882a"
     }
   ],
   "venue_report": [
@@ -2148,7 +2376,7 @@
     },
     {
       "venue": "Antler Gallery",
-      "events_found": 2,
+      "events_found": 5,
       "error": ""
     },
     {
@@ -2178,12 +2406,12 @@
     },
     {
       "venue": "Chefas Projects",
-      "events_found": 12,
+      "events_found": 3,
       "error": ""
     },
     {
       "venue": "Converge 45",
-      "events_found": 7,
+      "events_found": 0,
       "error": ""
     },
     {
@@ -2213,13 +2441,13 @@
     },
     {
       "venue": "Hoffman Gallery (Lewis & Clark)",
-      "events_found": 2,
+      "events_found": 8,
       "error": ""
     },
     {
       "venue": "Japanese American Museum of Oregon",
       "events_found": 0,
-      "error": "all pages failed to load"
+      "error": "page has almost no text (likely JavaScript-rendered)"
     },
     {
       "venue": "Jordan Schnitzer Museum of Art at PSU",
@@ -2248,7 +2476,7 @@
     },
     {
       "venue": "Oregon Contemporary",
-      "events_found": 3,
+      "events_found": 4,
       "error": ""
     },
     {
@@ -2278,8 +2506,8 @@
     },
     {
       "venue": "Portland Chinatown Museum",
-      "events_found": 2,
-      "error": ""
+      "events_found": 0,
+      "error": "all pages failed to load"
     },
     {
       "venue": "Portland Japanese Garden",
@@ -2293,7 +2521,7 @@
     },
     {
       "venue": "Russo Lee Gallery",
-      "events_found": 4,
+      "events_found": 5,
       "error": ""
     },
     {
@@ -2308,8 +2536,8 @@
     },
     {
       "venue": "Waterstone Gallery",
-      "events_found": 0,
-      "error": "all pages failed to load"
+      "events_found": 3,
+      "error": ""
     }
   ]
 }
