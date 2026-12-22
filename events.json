@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-21T13:39:08-08:00",
-  "event_count": 109,
+  "generated_at": "2026-12-22T11:54:40-08:00",
+  "event_count": 107,
   "events": [
-    {
-      "title": "Thought Forms: Open Studio",
-      "venue": "Oregon Contemporary",
-      "event_type": "exhibition",
-      "start_date": "2023-11-07",
-      "end_date": "2027-02-06",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.oregoncontemporary.org/thought-forms-open-studio",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/b67ff7ca-577f-4ba8-ae69-ae2e86d816e4/wNl9mO6w.png",
-      "neighborhood": "North",
-      "address": "8371 N Interstate Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "d8c72ae439aa"
-    },
     {
       "title": "American Land",
       "venue": "Portland Art Museum",
@@ -48,10 +29,12 @@
       "end_date": "2027-06-06",
       "start_time": null,
       "end_time": null,
-      "artists": [],
-      "description": "Elvin A. Duerst’s gift of works from the Spanish viceregal period in Central and South America.",
+      "artists": [
+        "Elvin A. Duerst"
+      ],
+      "description": "Elvin A. Duerst’s gift of works from the Spanish viceregal or colonial period in Central and South America.",
       "url": "https://portlandartmuseum.org/event/highest-heaven/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/William-Sartain-The-Aqueduct-904x565.jpg",
+      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/Archangel-Gabriel-904x565.jpg",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -68,9 +51,9 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Conversations in Clay presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
+      "description": "This exhibition presents a glimpse of the diverse range of directions in contemporary ceramics in Japan.",
       "url": "https://portlandartmuseum.org/event/conversations-in-clay/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/Archangel-Gabriel-904x565.jpg",
+      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/08/Matsui-Kosei-Jar-with-Marbleized-Pattern-904x565.jpg",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -87,7 +70,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Portraiture is about truth and honesty, reflecting how artists present their subjects.",
+      "description": "Portraiture is about truth and honesty, both in how we choose to have ourselves portrayed and in how artists present their subjects.",
       "url": "https://portlandartmuseum.org/event/facing-ourselves/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/George-Luks-Mike-the-Bite-904x565.jpg",
       "neighborhood": "Downtown",
@@ -125,7 +108,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "In 1952, the Portland Art Museum was given a spectacular selection of European art by the Kress Foundation.",
+      "description": "In 1952, the Portland Art Museum was given a spectacular selection of European art by the Samuel H. Kress Foundation.",
       "url": "https://portlandartmuseum.org/event/for-the-enjoyment-of-all/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/10/0061_0038_0000-Press-Kit-JPG-2400-Max-PPI-904x565.jpg",
       "neighborhood": "Downtown",
@@ -182,7 +165,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A display of ephemera and an extended documentary trailer foregrounding the history of the Black visual arts community.",
+      "description": "A display of ephemera and an extended documentary trailer foregrounding the history of the Black visual arts community in Northeast Portland.",
       "url": "https://portlandartmuseum.org/event/black-arts-pdx-at-the-create-space/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/BAE-Activation-Mural-Final-R-904x565.jpg",
       "neighborhood": "Downtown",
@@ -201,7 +184,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "The inaugural exhibition in the heart of the Rothko Pavilion speaks to our connection to our natural environment.",
+      "description": "The inaugural exhibition in the heart of the Rothko Pavilion speaks to the strong sense of place experienced through our connection to our natural environment.",
       "url": "https://portlandartmuseum.org/event/forming-nature-nature-formed/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/10/20251222_FormingNature_CFU_017-Website-JPG-2600-904x565.jpg",
       "neighborhood": "Downtown",
@@ -220,7 +203,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Heaven and Earth spotlights powerful works of art in the Museum’s collections from China.",
+      "description": "Heaven and Earth spotlights powerful works of art in the Museum’s collections, spanning creative practices in China across several millennia.",
       "url": "https://portlandartmuseum.org/event/heaven-and-earth-chinese-art-from-the-collections/",
       "image_url": "",
       "neighborhood": "Downtown",
@@ -239,7 +222,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "The exhibition showcases recent acquisitions alongside signature works reflecting on contemporary narratives.",
+      "description": "Featuring work across a range of media, the exhibition showcases recent acquisitions alongside signature works.",
       "url": "https://portlandartmuseum.org/event/here-we-are/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/10/feature-Leigh-Simone-Sentinel-904x565.jpg",
       "neighborhood": "Downtown",
@@ -279,7 +262,7 @@
       "artists": [
         "Lisa Jarrett"
       ],
-      "description": "Lisa Jarrett weaves together her interest in migration and tracing lost familial histories.",
+      "description": "Lisa Jarrett weaves together her interest in migration and tracing lost familial histories to Beauty Supply stores and salons.",
       "url": "https://portlandartmuseum.org/event/lisa-jarrett-tenderhead/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/12/Reinstallation-Tenderhead_CFU_034-904x565.jpg",
       "neighborhood": "Downtown",
@@ -319,9 +302,9 @@
       "artists": [
         "Marco Brambilla"
       ],
-      "description": "A lavish and satirical take on the silver-screen spectacle of Hollywood dreams.",
+      "description": "A lavish and satirical take on the silver-screen spectacle of Hollywood dreams and excesses.",
       "url": "https://portlandartmuseum.org/event/marco-brambilla/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/03/20251222_Brambilla_CFU_01-Press-Kit-JPG-2400-Max-PPI-904x565.jpg",
+      "image_url": "",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -378,7 +361,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Mount Hood’s iconic form marks the natural monument as home for Portlanders.",
+      "description": "Mount Hood’s iconic form, isolated presence on the horizon, and impressive height all serve to mark the natural monument as home for Portlanders.",
       "url": "https://portlandartmuseum.org/event/mystic-mountain/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/Albert-Bierstadt-Mount-Hood-904x565.jpg",
       "neighborhood": "Downtown",
@@ -418,7 +401,7 @@
       "artists": [
         "Pipilotti Rist"
       ],
-      "description": "Pipilotti Rist dissolves exhibition spaces through luminous color and moving imagery.",
+      "description": "Pipilotti Rist dissolves exhibition spaces through luminous color, moving imagery, and melodic sound.",
       "url": "https://portlandartmuseum.org/event/pipilotti-rist/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/09/Rist_4th-Floor-to-Mildness-904x565.jpg",
       "neighborhood": "Downtown",
@@ -477,7 +460,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition features a concise, chronological display of works by Mark Rothko.",
+      "description": "This exhibition features a concise, chronological display of works by the renowned American artist Mark Rothko.",
       "url": "https://portlandartmuseum.org/event/the-art-of-mark-rothko/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/07/featured-Rothko-No16-Green-White-Yellow-v2-904x565.jpg",
       "neighborhood": "Downtown",
@@ -496,7 +479,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition represents a rich tapestry of work created from the experiences of movement and migration.",
+      "description": "Covering a span of a hundred years, this exhibition represents a rich tapestry of work created from the experiences of movement, migration, and displacement.",
       "url": "https://portlandartmuseum.org/event/to-gather-your-leaving/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/09/Sharita-Towne-for-us-904x565.jpg",
       "neighborhood": "Downtown",
@@ -515,7 +498,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores diverse expressions of Buddhist visual culture from the 6th to 21st centuries.",
+      "description": "This exhibition explores diverse expressions of Buddhist visual culture in this region from the 6th to 21st centuries.",
       "url": "https://portlandartmuseum.org/event/word-in-flower-arts-of-buddhism/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/11/feature-Jang-Jin-ik-Fulfillment-of-Emptiness-904x565.jpg",
       "neighborhood": "Downtown",
@@ -536,7 +519,7 @@
       "artists": [
         "Todd McGrain"
       ],
-      "description": "Todd McGrain’s original bust of York was secretly installed on Mount Tabor in 2021.",
+      "description": "Todd McGrain’s original bust of York, the enslaved man who was the only African American member of the Lewis and Clark expedition.",
       "url": "https://portlandartmuseum.org/event/todd-mcgrain-debut-of-york/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/03/York-904x565.jpg",
       "neighborhood": "Downtown",
@@ -557,7 +540,7 @@
       "artists": [
         "Lisa Jarrett"
       ],
-      "description": "This exhibition is co-curated by Lisa Jarrett and the Harriet Tubman Center for Expanded Curatorial Practice.",
+      "description": "This exhibition is co-curated by Lisa Jarrett, an artist, educator, and curator, and the Harriet Tubman Center for Expanded Curatorial Practice.",
       "url": "https://portlandartmuseum.org/event/harriet-tubman-center-museum/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/04/KSMoCA-IMG_1102-904x565.jpg",
       "neighborhood": "Downtown",
@@ -576,7 +559,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Nine Women Artists will feature the work of the artists shown in Katherine Ace’s portrait painting.",
+      "description": "Inspired by Katherine Ace’s 9 Portraits as the foundational starting point for the exhibition.",
       "url": "https://portlandartmuseum.org/event/nine-women-artists/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/ACE279_9Portraits-904x565.jpg",
       "neighborhood": "Downtown",
@@ -614,7 +597,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "This exhibition explores an expansive concept of work, from manual labor to art creation.",
+      "description": "This exhibition explores an expansive concept of work, from manual labor to art creation and childcare.",
       "url": "https://portlandartmuseum.org/event/an-honest-days-work-photographs-of-labor/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/Labor-photography-904x565.jpg",
       "neighborhood": "Downtown",
@@ -635,7 +618,7 @@
       "artists": [
         "Yinka Ilori"
       ],
-      "description": "Yinka Ilori has designed a monumental work of asphalt art to fill the street.",
+      "description": "Internationally acclaimed British-Nigerian artist Yinka Ilori has designed a monumental work of asphalt art.",
       "url": "https://portlandartmuseum.org/event/yinka-ilori-mountains-full-of-blessings/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/05/Mountains-Full-of-Blessings-v3-904x565.jpg",
       "neighborhood": "Downtown",
@@ -677,7 +660,7 @@
       ],
       "description": "This exhibition introduces the artistry of Watanabe Sadao, who developed a unique stencil printing process.",
       "url": "https://portlandartmuseum.org/event/watanabe-sadao/",
-      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2025/09/Kikuo-Saito-Kitchen-Opera-904x565.jpg",
+      "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/07/Watanabe-Sadao-A-Modern-Madonna-904x565.jpg",
       "neighborhood": "Downtown",
       "address": "1219 SW Park Ave",
       "price": "ticketed",
@@ -713,7 +696,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "What is the purpose of a public monument? How does a monument remind us of what we care about?",
+      "description": "What is the purpose of a public monument? To whom does it belong?",
       "url": "https://portlandartmuseum.org/event/imagine-monuments-a-partnership-with-arts-in-education-of-the-gorge/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/09/Imagine-Monuments-904x565.jpg",
       "neighborhood": "Downtown",
@@ -722,6 +705,27 @@
       "price_note": "",
       "source": "ai",
       "id": "a56853c525a8"
+    },
+    {
+      "title": "Nicholas Stelter — Kiln-Fired Glass Vessels",
+      "venue": "Laura Vincent Design & Gallery",
+      "event_type": "exhibition",
+      "start_date": "2026-10-17",
+      "end_date": "2027-01-20",
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Nicholas Stelter"
+      ],
+      "description": "A showcase of kiln-fired glass vessels by Nicholas Stelter.",
+      "url": "https://lvdesignandgallery.com/exhibitions/122-nicholas-stelter-kiln-fired-glass-vessels/overview/",
+      "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-lauravincent/usr/images/exhibitions/main_image_override/122/img_3172-2.jpeg",
+      "neighborhood": "Pearl",
+      "address": "824 NW Davis St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "b23f0a48d8fb"
     },
     {
       "title": "Scenes of Serenity: Photography by Mathieu Rossi",
@@ -745,23 +749,23 @@
       "id": "7c4b1328fa65"
     },
     {
-      "title": "Rental Sales Gallery Holiday Gifts Show",
-      "venue": "Rental Sales Gallery (Portland Art Museum)",
+      "title": "Thought Forms: Open Studio",
+      "venue": "Oregon Contemporary",
       "event_type": "exhibition",
-      "start_date": "2026-11-12",
-      "end_date": "2027-01-02",
+      "start_date": "2026-11-07",
+      "end_date": "2027-02-06",
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "A holiday-focused show featuring art priced at $1,000 or less.",
-      "url": "https://www.rentalsalesgallery.com/events",
-      "image_url": "https://s3-us-west-2.amazonaws.com/assets.pam.org/rsg/RSG-Events.jpg",
-      "neighborhood": "Downtown",
-      "address": "1237 SW 10th Ave",
+      "description": "Curated by Jamison Edgar, CIR 12.",
+      "url": "https://www.oregoncontemporary.org/thought-forms-open-studio",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/7777379c-11ad-4c69-8239-4582c6fb2531/web-thoughtforms.png",
+      "neighborhood": "North",
+      "address": "8371 N Interstate Ave",
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "43796305ade5"
+      "id": "a3b9d14d52f2"
     },
     {
       "title": "Sanford Biggers: Cheshire",
@@ -774,7 +778,7 @@
       "artists": [
         "Sanford Biggers"
       ],
-      "description": "Sanford Biggers explores how symbols carry multiple meanings that shift from one context to another.",
+      "description": "Sanford Biggers works across sculpture, installation, video, music, and performance to explore how symbols carry multiple meanings.",
       "url": "https://portlandartmuseum.org/event/sanford-biggers-cheshire/",
       "image_url": "https://portlandartmuseum.org/wp-content/uploads/2026/12/Sanford-Biggers_Cheshire.jpg",
       "neighborhood": "Downtown",
@@ -799,7 +803,7 @@
       "neighborhood": "Alberta",
       "address": "1829 NE Alberta St",
       "price": "free",
-      "price_note": "Closed December 25, Open New Years Day 11am–5pm",
+      "price_note": "",
       "source": "ai",
       "id": "fd6981626eb0"
     },
@@ -836,7 +840,7 @@
         "Rick Bartow",
         "Seiichi Hiroshima"
       ],
-      "description": "Two close friends whose collaboration spanned decades.",
+      "description": "A collaboration spanning decades between two close friends.",
       "url": "https://froelickgallery.com/exhibitions/153-confidants-rick-bartow-and-seiichi-hiroshima-two-close-friends-whose-collaboration-spanned-decades./overview/",
       "image_url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/froelickgallery/images/view/0aef5c989e3b46e969206f42fe6c31fbj/froelickgallery-rick-bartow-bbj-amarylis-1999.jpg",
       "neighborhood": "Pearl",
@@ -887,7 +891,7 @@
       "id": "5e89cd9ae43a"
     },
     {
-      "title": "Present Perfect — Gallery 114 Member Show",
+      "title": "Present Perfect",
       "venue": "Gallery 114",
       "event_type": "exhibition",
       "start_date": "2026-12-03",
@@ -895,7 +899,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Annual holiday members’ show featuring works from current members.",
+      "description": "Gallery 114's annual holiday members’ show featuring works from all current members.",
       "url": "https://www.gallery114.com/current-exhibition",
       "image_url": "https://images.squarespace-cdn.com/content/v1/67e04ef9f0b47c2f40e68096/343485b5-e91d-4b61-b98c-30adba9f5ec0/G114+logo+with+white+stroke+8.7.22.jpg?format=1500w",
       "neighborhood": "Pearl",
@@ -903,7 +907,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "1375ccc27f5e"
+      "id": "5ae4457f84a2"
     },
     {
       "title": "Northwest Masters Works from Estates & Private Collections",
@@ -956,7 +960,7 @@
       "artists": [
         "Nonamey"
       ],
-      "description": "A community fundraiser and art show featuring local artist Nonamey.",
+      "description": "A community fundraiser and art show featuring new works by Nonamey.",
       "url": "https://theblackgallerypdx.com/",
       "image_url": "",
       "neighborhood": "Pearl",
@@ -967,7 +971,7 @@
       "id": "5d80c5fea3bb"
     },
     {
-      "title": "42°42’1”N/73°6’51”W (Coordinates Vol. I) Print Wall Group Exhibition",
+      "title": "42°42’1”N/73°6’51”W (Coordinates Vol. I)",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
@@ -983,10 +987,10 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "f3ac59cecc78"
+      "id": "34c7de4585bd"
     },
     {
-      "title": "COUNTRY Australian Indigenous Art Group Exhibition",
+      "title": "COUNTRY",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
@@ -1002,10 +1006,10 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "2bfb271d9d75"
+      "id": "e19a06845965"
     },
     {
-      "title": "Field | Source | Deflector Michelle Ross",
+      "title": "Field | Source | Deflector",
       "venue": "Elizabeth Leach Gallery",
       "event_type": "exhibition",
       "start_date": "2026-12-10",
@@ -1023,7 +1027,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "a618ed49a83f"
+      "id": "db6e9bdbe8ac"
     },
     {
       "title": "Teagan White: Wallowing",
@@ -1095,7 +1099,7 @@
       "start_time": "09:00",
       "end_time": "10:00",
       "artists": [],
-      "description": "Join a guided tour focused on mindfulness in the garden.",
+      "description": "Join us for a mindful exploration of the garden.",
       "url": "https://japanesegarden.org/pjg-events/mindfulness-tour/2026-12-27/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1133,7 +1137,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Exclusive access for members on New Year’s Day.",
+      "description": "Exclusive access for members on New Year's Day.",
       "url": "https://japanesegarden.org/pjg-events/new-years-day-members-only/2027-01-01/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1265,29 +1269,10 @@
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
-      "price_note": "",
-      "source": "ai",
-      "id": "cba85f803721"
-    },
-    {
-      "title": "First Thursday: Be My Guest",
-      "venue": "Waterstone Gallery",
-      "event_type": "art_walk",
-      "start_date": "2027-01-07",
-      "end_date": "2027-01-07",
-      "start_time": "17:00",
-      "end_time": "20:00",
-      "artists": [],
-      "description": "",
-      "url": "https://waterstonegallery.com/gallery-events",
-      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
-      "neighborhood": "Pearl",
-      "address": "124 NW 9th Ave",
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "363170fedbfa"
+      "id": "cba85f803721"
     },
     {
       "title": "Matt Schu 2027",
@@ -1382,11 +1367,12 @@
       "start_time": null,
       "end_time": null,
       "artists": [
-        "Pamela Hadley"
+        "Pamela Hadley",
+        "Marcus Fischer"
       ],
       "description": "",
       "url": "https://carnationcontemporary.com/Opening-Up",
-      "image_url": "https://freight.cargo.site/t/original/i/8a0bebe68f623df8bb4451e5ff3d66991e9b35a3c66ff585b2707ab136b496d5/GoRegarless_Promo_01.jpg",
+      "image_url": "https://freight.cargo.site/t/original/i/d597f94db7ba0551a6ec975cf18909ceaa357a9357e4bfe2f9adf6713bcba366/GoRegarless_Promo_02.jpg",
       "neighborhood": "North",
       "address": "8371 N Interstate Ave",
       "price": "free",
@@ -1403,15 +1389,34 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "",
+      "description": "Curated by Luke Wyland and Aidan Sank (SPACE).",
       "url": "https://www.oregoncontemporary.org/luke-wyland-a-person-ssspeaking",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/98327aaa-e74d-47d5-8e44-b4b45517f092/A+Person+Ssspeaking-+video+still+-+Luke+Wyland+-+courtesy+of+the+artist.jpg",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/bab79734-e0ab-4235-95f0-9f9db0122bf5/Sanctuary+Banners+SSP+%283%29.jpg",
       "neighborhood": "North",
       "address": "8371 N Interstate Ave",
       "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "f973fbf52492"
+    },
+    {
+      "title": "Opening Reception: A Person Ssspeaking",
+      "venue": "Oregon Contemporary",
+      "event_type": "opening_reception",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
+      "url": "https://www.oregoncontemporary.org/luke-wyland-a-person-ssspeaking",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/bab79734-e0ab-4235-95f0-9f9db0122bf5/Sanctuary+Banners+SSP+%283%29.jpg",
+      "neighborhood": "North",
+      "address": "8371 N Interstate Ave",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "8fdf7ade0173"
     },
     {
       "title": "Cultural Performance: Oregon Koto-Kai",
@@ -1443,7 +1448,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Engaging storytime activities for families.",
+      "description": "Join us for a special storytime session.",
       "url": "https://japanesegarden.org/pjg-events/storytime-in-the-family-studio-renewal/2027-01-09/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1456,13 +1461,13 @@
     {
       "title": "O-Shogatsu Festival, Japanese New Year",
       "venue": "Portland Japanese Garden",
-      "event_type": "other",
+      "event_type": "fair",
       "start_date": "2027-01-10",
       "end_date": "2027-01-10",
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Celebrate the Japanese New Year with festivities.",
+      "description": "Celebrate the Japanese New Year at our festival.",
       "url": "https://japanesegarden.org/pjg-events/o-shogatsu-festival-japanese-new-year/2027-01-10/",
       "image_url": "",
       "neighborhood": "Washington Park",
@@ -1470,7 +1475,7 @@
       "price": "ticketed",
       "price_note": "",
       "source": "ai",
-      "id": "bbbb796306c6"
+      "id": "7b755463fbcb"
     },
     {
       "title": "Illuminate Aura Photography",
@@ -1486,7 +1491,7 @@
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
+      "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "00b16fa2c07f"
@@ -1505,7 +1510,7 @@
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
+      "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "196c60045d76"
@@ -1519,7 +1524,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "Opening reception for Analog Printmaking in a Digital Age",
+      "description": "Opening reception for Analog Printmaking in a Digital Age.",
       "url": "https://www.lclark.edu/calendars/events/event/418526-analog-printmaking-in-a-digital-age-opening",
       "image_url": "https://www.lclark.edu/live/image/gid/225/width/144/height/144/crop/1/src_region/0,0,450,306/115776_POSTCARD-FRONT3-subtitlechange.rev.1797533241.jpg",
       "neighborhood": "Southwest",
@@ -1650,14 +1655,14 @@
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
       "start_time": "18:00",
-      "end_time": "19:00",
+      "end_time": "20:00",
       "artists": [],
       "description": "An evening designed to return your mind, body, and spirit to their natural glow.",
       "url": "https://www.thelanternpdx.org/gatherings/restore",
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
+      "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "ef6e5684a3bb"
@@ -1682,65 +1687,6 @@
       "id": "c99da0d55a60"
     },
     {
-      "title": "Artist Meet & Greet",
-      "venue": "Waterstone Gallery",
-      "event_type": "other",
-      "start_date": "2027-01-24",
-      "end_date": "2027-01-24",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://waterstonegallery.com/gallery-events",
-      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
-      "neighborhood": "Pearl",
-      "address": "124 NW 9th Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "f38c036201f9"
-    },
-    {
-      "title": "In Dialogue Selected Works From The Racks",
-      "venue": "Russo Lee Gallery",
-      "event_type": "exhibition",
-      "start_date": "2027-02-04",
-      "end_date": "2027-02-27",
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://russoleegallery.com/exhibitions",
-      "image_url": "",
-      "neighborhood": "Northwest",
-      "address": "805 NW 21st Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "5ba7ff7ae85f"
-    },
-    {
-      "title": "Roll Hardy",
-      "venue": "Russo Lee Gallery",
-      "event_type": "exhibition",
-      "start_date": "2027-02-04",
-      "end_date": "2027-02-27",
-      "start_time": null,
-      "end_time": null,
-      "artists": [
-        "Roll Hardy"
-      ],
-      "description": "",
-      "url": "https://russoleegallery.com/exhibitions",
-      "image_url": "",
-      "neighborhood": "Northwest",
-      "address": "805 NW 21st Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "cba14cbb806c"
-    },
-    {
       "title": "Microdose 7",
       "venue": "Nucleus Portland",
       "event_type": "exhibition",
@@ -1749,7 +1695,7 @@
       "start_time": null,
       "end_time": null,
       "artists": [],
-      "description": "In a society that often equates bigger with better, miniature art invites us to experience the power of small.",
+      "description": "Miniature art invites us to experience the power of small.",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/microdose-7",
       "image_url": "",
       "neighborhood": "Alberta",
@@ -1760,7 +1706,7 @@
       "id": "330315690f23"
     },
     {
-      "title": "Mizna Wada",
+      "title": "Mizna Wada Solo 2027",
       "venue": "Nucleus Portland",
       "event_type": "exhibition",
       "start_date": "2027-02-05",
@@ -1770,7 +1716,7 @@
       "artists": [
         "Mizna Wada"
       ],
-      "description": "",
+      "description": "Mizna Wada is a Japan-based illustrator and artist inspired by horror manga and films.",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/mizna-wada-solo",
       "image_url": "",
       "neighborhood": "Alberta",
@@ -1778,7 +1724,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "f6a30c505a76"
+      "id": "a90dfd614546"
     },
     {
       "title": "Opening Reception: Microdose 7",
@@ -1800,7 +1746,7 @@
       "id": "f1c8d91e4e17"
     },
     {
-      "title": "Opening Reception: Mizna Wada",
+      "title": "Opening Reception: Mizna Wada — Solo 2027",
       "venue": "Nucleus Portland",
       "event_type": "opening_reception",
       "start_date": "2027-02-05",
@@ -1818,7 +1764,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "1e307ea4d847"
+      "id": "8341d5430943"
     },
     {
       "title": "2027 Portland Jewish Film Festival",
@@ -1855,7 +1801,7 @@
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
+      "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "24effa48917e"
@@ -1878,7 +1824,7 @@
       "image_url": "",
       "neighborhood": "Southeast",
       "address": "2828 SE Stephens St",
-      "price": "suggested_donation",
+      "price": "free",
       "price_note": "",
       "source": "ai",
       "id": "df7943c348e3"
@@ -1891,8 +1837,10 @@
       "end_date": "2027-03-28",
       "start_time": null,
       "end_time": null,
-      "artists": [],
-      "description": "",
+      "artists": [
+        "Irene Saputra"
+      ],
+      "description": "Irene Saputra, known as Nengiren, creates intimate embroidered narratives.",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/nengiren-solo",
       "image_url": "",
       "neighborhood": "Alberta",
@@ -1910,7 +1858,9 @@
       "end_date": null,
       "start_time": "17:00",
       "end_time": "19:00",
-      "artists": [],
+      "artists": [
+        "Irene Saputra"
+      ],
       "description": "",
       "url": "https://www.nucleusportland.com/blogs/future-exhibitions/nengiren-solo",
       "image_url": "",
@@ -1922,7 +1872,7 @@
       "id": "0065d68c131a"
     },
     {
-      "title": "Susannah Kelly Art Award 2026",
+      "title": "Austyn Taylor",
       "venue": "Antler Gallery",
       "event_type": "exhibition",
       "start_date": null,
@@ -1930,11 +1880,70 @@
       "start_time": null,
       "end_time": null,
       "artists": [
-        "Ricardo Ales",
-        "Lauren Richelieu",
         "Austyn Taylor"
       ],
-      "description": "Featuring works by the winners of the Susannah Kelly Art Award.",
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/austyn-taylor",
+      "image_url": "https://i.shgcdn.com/431f2344-8adc-420f-8a12-71e7e834e8be/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "cd336529f20b"
+    },
+    {
+      "title": "Lauren Richelieu — In Wild Company",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Lauren Richelieu"
+      ],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/lauren-richelieu-in-wild-company",
+      "image_url": "https://i.shgcdn.com/af81aa77-57d6-4a81-9377-9640f0b761f6/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "c57347821e8b"
+    },
+    {
+      "title": "Ricardo Ales — To Let This Be Enough For Now",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [
+        "Ricardo Ales"
+      ],
+      "description": "",
+      "url": "https://www.antlerpdx.com/collections/ricardo-ales-to-let-this-be-enough-for-now",
+      "image_url": "https://i.shgcdn.com/5093c4d7-4765-4c23-b3c7-e543e37a9f42/-/format/auto/-/quality/normal/",
+      "neighborhood": "Alberta",
+      "address": "2714 NE Alberta St",
+      "price": "free",
+      "price_note": "",
+      "source": "ai",
+      "id": "67875c472c42"
+    },
+    {
+      "title": "The Ribbon",
+      "venue": "Antler Gallery",
+      "event_type": "exhibition",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "artists": [],
+      "description": "",
       "url": "https://www.antlerpdx.com/collections/the-ribbon-2026",
       "image_url": "https://i.shgcdn.com/6a75426a-7a67-4aa9-a0e3-6d79d085c817/-/format/auto/-/quality/normal/",
       "neighborhood": "Alberta",
@@ -1942,7 +1951,7 @@
       "price": "free",
       "price_note": "",
       "source": "ai",
-      "id": "52feeeaf6805"
+      "id": "4676842f73fd"
     },
     {
       "title": "Allison Hmura — Places Between Us",
@@ -1955,9 +1964,9 @@
       "artists": [
         "Allison Hmura"
       ],
-      "description": "Hmura explores the relationship between anatomy and landscape in her artwork.",
+      "description": "Hmura explores the relationship between anatomy and landscape through her artwork.",
       "url": "https://www.blackfish.com/artist-selected/allison-hmura-selected-works",
-      "image_url": "",
+      "image_url": "https://static.wixstatic.com/media/e8e512_190f1d212d1b4c89a9cb88090788d468~mv2.jpg/v1/fill/w_336,h_252,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhiteBackground_edited_edited_edited.jpg",
       "neighborhood": "Pearl",
       "address": "938 NW Everett St",
       "price": "free",
@@ -2069,25 +2078,6 @@
       "id": "53038130f8bf"
     },
     {
-      "title": "AFFORDABLE ART",
-      "venue": "Chefas Projects",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "",
-      "url": "https://www.stephaniechefas.com/affordable-art",
-      "image_url": "",
-      "neighborhood": "Central Eastside",
-      "address": "134 SE Taylor St, Suite 203",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "9f210526f05c"
-    },
-    {
       "title": "Analog Printmaking in a Digital Age",
       "venue": "Hoffman Gallery (Lewis & Clark)",
       "event_type": "exhibition",
@@ -2145,25 +2135,6 @@
       "price_note": "$8 general admission",
       "source": "ai",
       "id": "ca98d8ea264a"
-    },
-    {
-      "title": "Be My Guest",
-      "venue": "Waterstone Gallery",
-      "event_type": "exhibition",
-      "start_date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "artists": [],
-      "description": "Group show featuring gallery members and their guests.",
-      "url": "https://waterstonegallery.com/exhibitions",
-      "image_url": "https://cdn.artcld.com/img/t1iewy0n5zamr96jjgvv.jpg",
-      "neighborhood": "Pearl",
-      "address": "124 NW 9th Ave",
-      "price": "free",
-      "price_note": "",
-      "source": "ai",
-      "id": "fbe64a39882a"
     }
   ],
   "venue_report": [
@@ -2184,7 +2155,7 @@
     },
     {
       "venue": "Antler Gallery",
-      "events_found": 2,
+      "events_found": 5,
       "error": ""
     },
     {
@@ -2214,12 +2185,12 @@
     },
     {
       "venue": "Chefas Projects",
-      "events_found": 15,
+      "events_found": 12,
       "error": ""
     },
     {
       "venue": "Converge 45",
-      "events_found": 0,
+      "events_found": 7,
       "error": ""
     },
     {
@@ -2264,7 +2235,7 @@
     },
     {
       "venue": "Laura Vincent Design & Gallery",
-      "events_found": 10,
+      "events_found": 3,
       "error": ""
     },
     {
@@ -2284,7 +2255,7 @@
     },
     {
       "venue": "Oregon Contemporary",
-      "events_found": 2,
+      "events_found": 3,
       "error": ""
     },
     {
@@ -2329,7 +2300,7 @@
     },
     {
       "venue": "Russo Lee Gallery",
-      "events_found": 6,
+      "events_found": 4,
       "error": ""
     },
     {
@@ -2344,8 +2315,8 @@
     },
     {
       "venue": "Waterstone Gallery",
-      "events_found": 3,
-      "error": ""
+      "events_found": 0,
+      "error": "all pages failed to load"
     }
   ]
 }
