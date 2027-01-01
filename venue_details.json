@@ -36,16 +36,16 @@
   },
   "by_appointment": true,
   "hours_note": "",
-  "admission": "free",
+  "admission": "suggested_donation",
   "admission_note": "",
   "free_days": [],
   "sources": [
    "https://www.blackfish.com/",
    "https://www.blackfish.com/dev-about",
    "https://www.blackfish.com/contact-8",
-   "https://www.blackfish.com/exhibition-groups/current-exhibition-november-2026"
+   "https://www.blackfish.com/exhibition-groups/december-2026"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Gallery 114": {
   "hours": {
@@ -87,7 +87,7 @@
    "https://www.gallery114.com/contact",
    "https://www.gallery114.com/ourstory"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Laura Vincent Design & Gallery": {
   "hours": {
@@ -125,7 +125,7 @@
    "sun": []
   },
   "by_appointment": true,
-  "hours_note": "",
+  "hours_note": "HOLIDAY CLOSURE: December 22 - January 9, 2027",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -134,7 +134,7 @@
    "https://lvdesignandgallery.com/contact/",
    "https://lvdesignandgallery.com/contact/form/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Waterstone Gallery": {
   "hours": {
@@ -146,12 +146,7 @@
      "17:30"
     ]
    ],
-   "thu": [
-    [
-     "11:00",
-     "17:30"
-    ]
-   ],
+   "thu": [],
    "fri": [
     [
      "11:00",
@@ -181,7 +176,7 @@
    "https://waterstonegallery.com/about",
    "https://waterstonegallery.com/contact"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Elizabeth Leach Gallery": {
   "hours": {
@@ -226,10 +221,9 @@
   "sources": [
    "https://www.elizabethleach.com/",
    "https://www.elizabethleach.com/about/",
-   "https://www.elizabethleach.com/exhibitions/272/overview/",
    "https://www.elizabethleach.com/contact/form/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Froelick Gallery": {
   "hours": {
@@ -276,7 +270,7 @@
    "https://froelickgallery.com/contact/",
    "https://froelickgallery.com/contact/form/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Augen Gallery": {
   "hours": {
@@ -304,7 +298,7 @@
    "sun": []
   },
   "by_appointment": true,
-  "hours_note": "Open by appointment other days/times",
+  "hours_note": "",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -312,7 +306,7 @@
    "https://www.augengallery.com/",
    "https://www.augengallery.com/about/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Blue Sky Gallery": {
   "hours": {
@@ -355,7 +349,7 @@
    "https://www.blueskygallery.org/visit",
    "https://www.blueskygallery.org/about-us"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "The Black Gallery": {
   "hours": {
@@ -365,16 +359,11 @@
    "thu": [],
    "fri": [],
    "sat": [],
-   "sun": [
-    [
-     "13:00",
-     "16:00"
-    ]
-   ]
+   "sun": []
   },
   "by_appointment": true,
   "hours_note": "Hours not listed",
-  "admission": "free",
+  "admission": "unknown",
   "admission_note": "",
   "free_days": [],
   "sources": [
@@ -382,7 +371,7 @@
    "https://theblackgallerypdx.com/about",
    "https://theblackgallerypdx.com/contact-form"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Center for Contemporary Art & Culture (PNCA)": {
   "hours": {
@@ -406,7 +395,7 @@
    "https://pnca.willamette.edu/admissions/apply/",
    "https://pnca.willamette.edu/admissions/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "PDX Contemporary Art": {
   "hours": {
@@ -451,42 +440,23 @@
   "sources": [
    "https://pdxcontemporaryart.com/",
    "https://pdxcontemporaryart.com/about",
-   "https://pdxcontemporaryart.com/contact"
+   "https://pdxcontemporaryart.com/contact",
+   "https://pdxcontemporaryart.com/news/holiday-hours-2"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Russo Lee Gallery": {
   "hours": {
    "mon": [],
    "tue": [],
-   "wed": [
-    [
-     "10:30",
-     "17:30"
-    ]
-   ],
-   "thu": [
-    [
-     "10:30",
-     "17:30"
-    ]
-   ],
-   "fri": [
-    [
-     "10:30",
-     "17:30"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "17:00"
-    ]
-   ],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
    "sun": []
   },
   "by_appointment": true,
-  "hours_note": "",
+  "hours_note": "Closed holidays",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -495,7 +465,7 @@
    "https://russoleegallery.com/about",
    "https://russoleegallery.com/contact"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Adams and Ollman": {
   "hours": {
@@ -515,7 +485,7 @@
   "sources": [
    "https://adamsandollman.com/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Converge 45": {
   "hours": {
@@ -527,7 +497,7 @@
    "sat": [],
    "sun": []
   },
-  "by_appointment": false,
+  "by_appointment": true,
   "hours_note": "Hours not listed",
   "admission": "unknown",
   "admission_note": "",
@@ -538,12 +508,17 @@
    "https://www.converge45.org/contact",
    "https://www.converge45.org/2026-here-to-you-now"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Oregon Jewish Museum and Center for Holocaust Education": {
   "hours": {
    "mon": [],
-   "tue": [],
+   "tue": [
+    [
+     "11:00",
+     "16:00"
+    ]
+   ],
    "wed": [
     [
      "11:00",
@@ -556,12 +531,7 @@
      "16:00"
     ]
    ],
-   "fri": [
-    [
-     "11:00",
-     "16:00"
-    ]
-   ],
+   "fri": [],
    "sat": [
     [
      "11:00",
@@ -576,7 +546,7 @@
    ]
   },
   "by_appointment": false,
-  "hours_note": "Closed holidays",
+  "hours_note": "",
   "admission": "ticketed",
   "admission_note": "Adults: $10, Seniors: $6, Students: $5, Members: Free, Children under 12: Free",
   "free_days": [],
@@ -587,7 +557,7 @@
    "https://www.ojmche.org/visit-ojmche/",
    "https://www.ojmche.org/visit-ojmche/museum-shop/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Japanese American Museum of Oregon": {
   "hours": {
@@ -669,7 +639,7 @@
    ]
   },
   "by_appointment": true,
-  "hours_note": "",
+  "hours_note": "Closed holidays",
   "admission": "ticketed",
   "admission_note": "Adult: $8, Senior: $6, Student: $5, Child (12 Under): Free",
   "free_days": [],
@@ -679,7 +649,7 @@
    "https://www.portlandchinatownmuseum.org/about/",
    "https://www.portlandchinatownmuseum.org/about/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Portland Art Museum": {
   "hours": {
@@ -722,12 +692,12 @@
    ]
   },
   "by_appointment": false,
-  "hours_note": "* Free admission from 10am – 7pm on the first Thursday of each month.",
+  "hours_note": "Closed holidays",
   "admission": "ticketed",
-  "admission_note": "Members free, Adults $24.50, Seniors $22.50, Students free, Children 17 and under free.",
+  "admission_note": "$27.50 adults, $24.50 seniors, $22.50 college students, free for members and children 17 and under",
   "free_days": [
    {
-    "description": "Free admission on the first Thursday of each month.",
+    "description": "Free admission on the first Thursday of each month",
     "rule": {
      "type": "monthly_nth_weekday",
      "nth": 1,
@@ -744,7 +714,7 @@
    "https://portlandartmuseum.org/blog/portland-art-museum-marks-transformative-first-year-post-expansion-with-nearly-500000-visits/",
    "https://portlandartmuseum.org/about-the-museum/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Rental Sales Gallery (Portland Art Museum)": {
   "hours": {
@@ -789,21 +759,51 @@
   "sources": [
    "https://www.rentalsalesgallery.com/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Jordan Schnitzer Museum of Art at PSU": {
   "hours": {
-   "mon": [],
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
-   "sat": [],
+   "mon": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "17:00"
+    ]
+   ],
    "sun": []
   },
   "by_appointment": false,
-  "hours_note": "Hours not listed",
-  "admission": "unknown",
+  "hours_note": "",
+  "admission": "free",
   "admission_note": "",
   "free_days": [],
   "sources": [
@@ -813,20 +813,50 @@
    "https://www.pdx.edu/admissions/request-information",
    "https://www.pdx.edu/visit/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Portland Japanese Garden": {
   "hours": {
-   "mon": [],
-   "tue": [],
-   "wed": [],
-   "thu": [],
+   "mon": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
    "fri": [],
-   "sat": [],
-   "sun": []
+   "sat": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ]
   },
   "by_appointment": false,
-  "hours_note": "Hours vary — check website",
+  "hours_note": "Closed Fridays",
   "admission": "ticketed",
   "admission_note": "$22.50 adults, additional pricing available",
   "free_days": [],
@@ -837,7 +867,7 @@
    "https://japanesegarden.org/visitvirtually/",
    "https://japanesegarden.org/about-portland-japanese-garden/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "One Grand Gallery": {
   "hours": {
@@ -893,7 +923,7 @@
    "https://onegrandgallery.com/",
    "https://onegrandgallery.com/About"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Chefas Projects": {
   "hours": {
@@ -935,7 +965,7 @@
    "https://www.stephaniechefas.com/registration",
    "https://www.stephaniechefas.com/contact"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Nationale": {
   "hours": {
@@ -973,7 +1003,7 @@
    ]
   },
   "by_appointment": true,
-  "hours_note": "Most Sundays · 12–5pm (please double check before visiting)",
+  "hours_note": "Closed December 29-January 1; Open 12-6pm Saturday, January 2; Open 12-3pm Sunday, January 3; Closed January 4-6",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -981,7 +1011,7 @@
    "https://www.nationale.us/",
    "https://www.nationale.us/info"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Annie Meyer Gallery": {
   "hours": {
@@ -1014,7 +1044,7 @@
    "sun": []
   },
   "by_appointment": true,
-  "hours_note": "Open First Friday until 9pm",
+  "hours_note": "Open First Friday until 21:00",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -1023,7 +1053,7 @@
    "https://anniemeyergallery.com/about/",
    "https://anniemeyergallery.com/contact/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Cooley Gallery (Reed College)": {
   "hours": {
@@ -1064,7 +1094,7 @@
    "https://www.reed.edu/cooley/",
    "https://www.reed.edu/cooley/about.html"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Hoffman Gallery (Lewis & Clark)": {
   "hours": {
@@ -1123,7 +1153,7 @@
    "https://www.lclark.edu/visit/",
    "https://www.lclark.edu/about/alumni/"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Alberta Street Gallery": {
   "hours": {
@@ -1181,7 +1211,7 @@
    "https://www.albertastreetgallery.com/learn-more-about-membership.html",
    "https://www.albertastreetgallery.com/contact_us.html"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Nucleus Portland": {
   "hours": {
@@ -1223,7 +1253,7 @@
    "https://www.nucleusportland.com/pages/about-us",
    "https://www.nucleusportland.com/pages/about-us"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Antler Gallery": {
   "hours": {
@@ -1245,13 +1275,13 @@
    ],
    "sun": [
     [
-     "11:00",
-     "15:00"
+     "10:00",
+     "14:00"
     ]
    ]
   },
   "by_appointment": false,
-  "hours_note": "Open for public viewing on specified days.",
+  "hours_note": "",
   "admission": "free",
   "admission_note": "",
   "free_days": [],
@@ -1259,7 +1289,7 @@
    "https://www.antlerpdx.com/",
    "https://www.antlerpdx.com/pages/about-us"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Ori Gallery": {
   "hours": {
@@ -1300,7 +1330,7 @@
    "https://oriartgallery.org/",
    "https://oriartgallery.org/contact"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Oregon Contemporary": {
   "hours": {
@@ -1344,7 +1374,7 @@
    "https://www.oregoncontemporary.org/about-us",
    "https://www.oregoncontemporary.org/visit"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "Carnation Contemporary": {
   "hours": {
@@ -1375,7 +1405,7 @@
    "https://carnationcontemporary.com/",
    "https://carnationcontemporary.com/Information"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "PICA (Portland Institute for Contemporary Art)": {
   "hours": {
@@ -1388,7 +1418,7 @@
    "sun": []
   },
   "by_appointment": false,
-  "hours_note": "Hours not listed",
+  "hours_note": "Hours vary — check website",
   "admission": "unknown",
   "admission_note": "",
   "free_days": [],
@@ -1399,7 +1429,7 @@
    "https://www.pica.org/about/press",
    "https://www.pica.org/about/jobs"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  },
  "The Lantern": {
   "hours": {
@@ -1421,6 +1451,6 @@
    "https://www.thelanternpdx.org/about",
    "https://www.thelanternpdx.org/contact"
   ],
-  "checked_at": "2026-11-22"
+  "checked_at": "2027-01-01"
  }
 }
